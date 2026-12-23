@@ -6,7 +6,7 @@
   // Never leave a visitor behind the loader: a slow or broken 3D load falls back to the plain page.
   setTimeout(function () { if (!root.classList.contains('hero-ready')) root.classList.add('hero-fallback'); }, 12000);
 
-  function onScroll() { root.classList.toggle('scrolled', scrollY > innerHeight * .8); }
+  function onScroll() { root.classList.toggle('scrolled', scrollY > 24); }
   addEventListener('scroll', onScroll, { passive: true }); onScroll();
   $$('[data-top]').forEach(function (a) { a.addEventListener('click', function (e) { e.preventDefault(); scrollTo({ top: 0, behavior: calm ? 'auto' : 'smooth' }); }); });
 
