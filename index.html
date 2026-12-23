@@ -12,179 +12,23 @@
     <link rel="alternate" hreflang="x-default" href="https://bkvideoedit.com/">
     <meta property="og:title" content="BK Video Edit | Send Your Footage, Get a Post-Ready Video">
     <meta property="og:description" content="Upload your raw footage, get a fixed quote, receive a post-ready edit. Short-form edits $8, with 24-hour turnaround on eligible projects.">
+    <meta property="og:image" content="https://bkvideoedit.com/assets/img/og.jpg">
+    <meta name="twitter:card" content="summary_large_image">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://bkvideoedit.com/">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Roboto+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Anybody:ital,wdth,wght@0,50..150,400..900;1,50..150,400..900&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-    <style>
-        :root {
-            --bg: #0B0B0B;
-            --surface: #121212;
-            --text-main: #EDE9DF;
-            --text-muted: #A8A59B;
-            --accent: #E7A83E;
-            --accent-sec: #D45B4F;
-            --ok: #25D366;
-            --border: #2B2B29;
-            --font-heading: 'Oswald', sans-serif;
-            --font-mono: 'Roboto Mono', monospace;
-        }
-        html { scroll-behavior: smooth; }
-        *, *::before, *::after { box-sizing: border-box; }
-        body { background: var(--bg); color: var(--text-main); font-family: var(--font-mono); margin: 0; line-height: 1.6; overflow-x: hidden; }
-        a { color: inherit; text-decoration: none; }
-        .wrap { max-width: 1400px; margin: 0 auto; padding: 0 5%; }
-        h1, h2, h3 { font-family: var(--font-heading); text-transform: uppercase; margin: 0; line-height: 1.1; }
-        h1 { font-size: clamp(2.6rem, 6.8vw, 5.4rem); letter-spacing: -0.01em; }
-        h2 { font-size: clamp(1.9rem, 4.4vw, 3.6rem); }
-        h3 { font-size: 1.4rem; font-weight: 500; }
-        .accent { color: var(--accent); }
-        .meta { font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); margin: 0 0 0.8rem; }
-        .muted { color: var(--text-muted); }
-
-        .btn { display: inline-block; font-family: var(--font-mono); font-size: 0.85rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; padding: 1rem 1.8rem; border: 1px solid var(--border); cursor: pointer; transition: transform .2s ease-out, background-color .2s ease-out, border-color .2s ease-out; }
-        .btn:hover { transform: translateY(-2px); border-color: var(--text-main); }
-        .btn-primary { background: var(--accent); color: var(--bg); border-color: var(--accent); }
-        .btn-primary:hover { background: #f0b95c; border-color: #f0b95c; }
-        .btn-hero { font-size: 1.05rem; padding: 1.2rem 2.2rem; box-shadow: 0 8px 30px rgba(231,168,62,0.25); }
-        .btn-small { padding: 0.55rem 1rem; font-size: 0.72rem; }
-
-        header.site { position: fixed; top: 0; width: 100%; background: rgba(11,11,11,0.95); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); z-index: 100; }
-        .header-inner { display: flex; justify-content: space-between; align-items: center; padding: 0.9rem 5%; max-width: 1600px; margin: 0 auto; gap: 1rem; }
-        .brand { display: flex; align-items: center; gap: 0.75rem; }
-        .logo-mark { width: 24px; height: 24px; border: 2px solid var(--text-main); display: flex; align-items: center; justify-content: center; flex: none; }
-        .logo-mark span { width: 2px; height: 12px; background: var(--accent); }
-        .wordmark { font-family: var(--font-heading); font-size: 1.2rem; font-weight: 700; letter-spacing: 0.05em; }
-        nav.main { display: flex; gap: 2rem; }
-        nav.main a { font-size: 0.75rem; text-transform: uppercase; color: var(--text-muted); }
-        nav.main a:hover { color: var(--text-main); }
-
-        .hero { min-height: 100vh; display: grid; grid-template-columns: 1.15fr 0.85fr; align-items: center; gap: 4rem; padding: 8rem 5% 4rem; max-width: 1600px; margin: 0 auto; }
-        .badge { display: inline-flex; align-items: center; gap: 0.5rem; background: rgba(37,211,102,0.1); border: 1px solid rgba(37,211,102,0.3); color: var(--ok); padding: 0.4rem 0.8rem; border-radius: 4px; font-size: 0.7rem; text-transform: uppercase; margin-bottom: 1.25rem; }
-        .badge i { width: 8px; height: 8px; border-radius: 50%; background: var(--ok); box-shadow: 0 0 8px var(--ok); }
-        .hero p.sub { color: var(--text-muted); font-size: 1.05rem; max-width: 540px; margin: 1.5rem 0 2rem; }
-        .hero-actions { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; }
-        .hero-note { color: var(--text-muted); font-size: 0.8rem; margin: 1.1rem 0 0; }
-        .video-frame { width: 100%; max-width: 320px; aspect-ratio: 9/16; margin: 0 auto; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; background: #000; position: relative; box-shadow: 0 10px 30px rgba(0,0,0,0.5); }
-        .video-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
-
-        section.block { padding: 6rem 0; }
-        .section-head { border-bottom: 1px solid var(--border); padding-bottom: 1.25rem; margin-bottom: 3rem; }
-        .section-head p.intro { color: var(--text-muted); max-width: 680px; margin: 1rem 0 0; }
-
-        .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.4rem; }
-        .card { border: 1px solid var(--border); background: var(--surface); padding: 1.75rem; }
-        .card .num { font-family: var(--font-heading); font-size: 2rem; color: var(--accent); }
-        .card h3 { margin: 0.4rem 0 0.6rem; }
-        .card p { color: var(--text-muted); margin: 0; font-size: 0.92rem; }
-        .center-cta { text-align: center; margin-top: 2.5rem; }
-
-        .reels-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.4rem; align-items: start; }
-        .reel-card { min-width: 0; background: linear-gradient(145deg, #171612, #0d0d0c); border: 1px solid var(--border); overflow: hidden; }
-        .reel-media { position: relative; width: 100%; aspect-ratio: 9/16; max-height: 620px; background: #000; overflow: hidden; }
-        .reel-media iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
-        .reel-copy { padding: 1.4rem 1.35rem 1.5rem; }
-        .reel-kicker { color: var(--accent); font-size: .68rem; letter-spacing: .12em; text-transform: uppercase; }
-        .reel-copy h3 { font-size: 1.4rem; line-height: 1.15; margin: .6rem 0; font-weight: 700; }
-        .reel-copy p { color: var(--text-muted); font-size: .8rem; line-height: 1.7; margin: 0 0 1rem; }
-        .reel-link { display: inline-block; color: var(--accent); font-size: .72rem; letter-spacing: .06em; text-transform: uppercase; border-bottom: 1px solid var(--accent); padding-bottom: .25rem; }
-
-        @media (min-width: 1101px) { .reels-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
-        .wide-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.4rem; margin-bottom: 1.4rem; }
-        .reel-media.wide { aspect-ratio: 16/9; max-height: none; }
-        .reel-media.profile { aspect-ratio: 4/5; max-height: none; background: #fff; }
-        .trust { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.5rem; border: 1px solid var(--accent); background: var(--surface); padding: 1.75rem 2rem; margin-top: 2.5rem; }
-        .trust h3 { font-size: 1.5rem; font-weight: 700; margin: 0 0 0.4rem; }
-        .trust p { color: var(--text-muted); margin: 0; max-width: 60ch; font-size: 0.92rem; }
-        .trust-actions { display: flex; flex-wrap: wrap; gap: 0.8rem; }
-        .btn-upwork { background: #14a800; border-color: #14a800; color: #fff; }
-        .btn-upwork:hover { background: #17c200; border-color: #17c200; }
-        .style-band { border-left: 3px solid var(--accent); background: rgba(231,168,62,0.07); padding: 1.5rem 1.75rem; margin-bottom: 2.5rem; }
-        .style-band h3 { font-size: 1.6rem; font-weight: 700; margin: 0 0 0.5rem; }
-        .style-band p { color: var(--text-muted); margin: 0; max-width: 75ch; }
-        .hero-trust { font-size: 0.8rem; margin: 0.6rem 0 0; }
-        .hero-trust a { color: var(--text-main); border-bottom: 1px solid #14a800; }
-        .price-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.2rem; }
-        .price-card { border: 1px solid var(--border); background: var(--surface); padding: 1.6rem; display: flex; flex-direction: column; }
-        .price-card.main { border-color: var(--accent); }
-        .price-tag { font-size: 0.72rem; color: var(--accent); letter-spacing: 0.08em; text-transform: uppercase; }
-        .price-card h3 { margin: 0.4rem 0 0; }
-        .price-now { font-family: var(--font-heading); font-size: 2.6rem; line-height: 1.2; margin-top: 0.6rem; }
-        .price-now small { font-family: var(--font-mono); font-size: 0.78rem; color: var(--text-muted); }
-        .price-card p { color: var(--text-muted); font-size: 0.9rem; margin: 0.8rem 0 0; }
-        .price-card ul { margin: 0.9rem 0 0; padding-left: 1.1rem; font-size: 0.88rem; }
-        .price-card li { margin-bottom: 0.25rem; }
-        .price-extra { margin-top: auto; padding-top: 1rem; font-size: 0.8rem; color: var(--accent); }
-        .price-notes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.2rem; margin-top: 1.2rem; }
-        .price-note { border: 1px dashed var(--border); padding: 1.1rem 1.3rem; font-size: 0.9rem; color: var(--text-muted); }
-        .price-note b { color: var(--text-main); display: block; margin-bottom: 0.2rem; }
-        .price-note span { color: var(--accent); }
-
-        .faq { max-width: 900px; }
-        .faq details { border-bottom: 1px solid var(--border); padding: 1.2rem 0; }
-        .faq summary { cursor: pointer; font-family: var(--font-heading); font-size: 1.2rem; text-transform: uppercase; list-style: none; display: flex; justify-content: space-between; gap: 1rem; }
-        .faq summary::-webkit-details-marker { display: none; }
-        .faq summary::after { content: '+'; color: var(--accent); }
-        .faq details[open] summary::after { content: '–'; }
-        .faq p { color: var(--text-muted); margin: 0.8rem 0 0; max-width: 70ch; }
-
-        .final { background: var(--surface); border-top: 1px solid var(--border); text-align: center; padding: 7rem 5%; }
-        .final p { color: var(--text-muted); max-width: 620px; margin: 1.5rem auto 2rem; font-size: 1.05rem; }
-        .final .alt { display: block; margin-top: 1.5rem; font-size: 0.85rem; color: var(--text-muted); }
-        .final .alt a { color: var(--text-main); border-bottom: 1px solid var(--accent); }
-        .final .alt .copied { color: var(--ok); }
-
-        footer.site { padding: 3rem 5%; border-top: 1px solid var(--border); }
-        .footer-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1.5rem; max-width: 1600px; margin: 0 auto; font-size: 0.75rem; text-transform: uppercase; color: var(--text-muted); }
-        .footer-links { display: flex; gap: 1.5rem; flex-wrap: wrap; }
-        .footer-links a:hover { color: var(--accent); }
-
-        @media (max-width: 1100px) { .price-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-        @media (max-width: 900px) {
-            nav.main { display: none; }
-            .hero { grid-template-columns: 1fr; text-align: center; padding-top: 7rem; gap: 2.5rem; min-height: 0; }
-            .hero p.sub { margin-inline: auto; }
-            .hero-actions { justify-content: center; }
-            .hero-actions .btn-hero { width: 100%; }
-            .grid-3, .price-notes { grid-template-columns: 1fr; }
-            .reels-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-            .wide-grid { grid-template-columns: 1fr; }
-            .trust { flex-direction: column; align-items: flex-start; }
-            section.block { padding: 4rem 0; }
-            .footer-inner { flex-direction: column; text-align: center; }
-        }
-        @media (max-width: 600px) { .reels-grid, .price-grid { grid-template-columns: 1fr; } }
-
-        /* Quick quote + floating WhatsApp */
-        .quick { border: 1px solid var(--accent); background: var(--surface); padding: 2rem; display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 2.5rem; align-items: center; }
-        .quick h2 { font-size: clamp(1.7rem, 3.4vw, 2.6rem); }
-        .quick .muted { margin: 0.8rem 0 0; font-size: 0.92rem; }
-        .quick-form { display: grid; grid-template-columns: 1fr 1fr; gap: 0.9rem; }
-        .quick-form label { display: flex; flex-direction: column; gap: 0.35rem; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-muted); }
-        .quick-form input, .quick-form select { font: inherit; font-size: 0.95rem; color: var(--text-main); background: var(--bg); border: 1px solid var(--border); padding: 0.8rem; text-transform: none; letter-spacing: 0; }
-        .quick-form input:focus, .quick-form select:focus { outline: none; border-color: var(--accent); }
-        .quick > * { min-width: 0; }
-        .quick-form label { min-width: 0; }
-        .quick-form input, .quick-form select { width: 100%; min-width: 0; }
-        .quick-form .full { grid-column: 1 / -1; }
-        .quick-form .btn { width: 100%; cursor: pointer; }
-        .quick-form .err { color: var(--accent-sec); font-size: 0.8rem; min-height: 1em; margin: 0; }
-        .quick-wrap { padding: 2rem 0 0; }
-        .quick-wrap .trust { margin-top: 1.4rem; }
-        .wa-float { position: fixed; right: 18px; bottom: 18px; z-index: 200; display: flex; align-items: center; gap: 0.5rem; background: var(--ok); color: #06240f; font-weight: 700; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.04em; padding: 0.85rem 1.1rem; border-radius: 999px; box-shadow: 0 8px 24px rgba(0,0,0,0.45); }
-        .wa-float:hover { background: #3be07a; }
-        .wa-float svg { width: 20px; height: 20px; flex: none; }
-        @media (max-width: 900px) { .quick { grid-template-columns: 1fr; padding: 1.25rem; gap: 1.5rem; } .quick-form .btn { white-space: normal; padding: 1rem; } .quick-form { grid-template-columns: 1fr; } }
-        @media (max-width: 600px) { .wa-float span { display: none; } .wa-float { padding: 0.9rem; } }
-    </style>
+    <script>document.documentElement.classList.add('js')</script>
+    <link rel="stylesheet" href="/assets/css/site.css">
+    <link rel="stylesheet" href="/assets/css/story.css">
     <link rel="icon" href="/favicon.ico" sizes="any">
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
     <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-    <meta name="theme-color" content="#0B0B0B">
+    <meta name="theme-color" content="#080B10">
     <!-- Meta Pixel Code -->
     <script>
     !function(f,b,e,v,n,t,s)
@@ -211,228 +55,194 @@
     <!-- End Meta Pixel Code -->
 </head>
 <body>
-    <header class="site">
-        <div class="header-inner">
-            <a href="/" class="brand">
-                <div class="logo-mark"><span></span></div>
-                <span class="wordmark">BK VIDEO EDIT</span>
-            </a>
-            <nav class="main">
-                <a href="#quote">Free test edit</a>
-                <a href="#how">How it works</a>
-                <a href="#work">Work</a>
-                <a href="#pricing">Pricing</a>
-                <a href="#faq">FAQ</a>
-            </nav>
-            <a href="/start/" class="btn btn-primary btn-small">Send footage</a>
+<a class="skip" href="#raw-to-finished">Skip to content</a>
+<div id="loader" role="status"><div class="load-in"><span id="loaderText">Setting up the stage</span><i id="loaderBar"></i></div></div>
+<div id="cursor" aria-hidden="true"></div>
+
+<header class="site">
+  <a href="/" class="brand" aria-label="BK Video Edit, home"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M2 2h24v24H2z"/><path class="cut" d="M14 7v14"/></svg><span>BK Video Edit</span></a>
+  <nav class="main" aria-label="Main">
+    <a href="#work">Work</a><a href="#quote">Free test edit</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a>
+  </nav>
+  <div class="head-act">
+    <button class="sound" type="button" aria-pressed="false" data-sound><span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="sound-t">Sound off</span></button>
+    <a href="/start/" class="btn btn-main btn-sm">Send footage</a>
+  </div>
+</header>
+
+<main>
+<section id="hero" class="hero" aria-label="Introduction">
+  <canvas id="stage" aria-hidden="true"></canvas>
+  <svg id="guides" aria-hidden="true"></svg>
+  <div class="views-copy">
+    <article class="view-copy" data-view="0">
+      <h1 class="scan"><span class="ln" data-text="Send your footage.">Send your footage.</span> <span class="ln hot" data-text="Get back a post⁠-⁠ready video.">Get back a post⁠-⁠ready video.</span></h1>
+      <p>Upload your raw clips, tell us what you need, and get an edit with cuts, captions, music and color.</p>
+      <div class="acts"><a href="/start/" class="btn btn-main">Send your footage</a><a href="#quote" class="btn">Free test edit</a></div>
+      <p class="fine">$8 per short-form edit. First version in 24 hours on eligible projects, once accepted.</p>
+    </article>
+    <article class="view-copy" data-view="1">
+      <h2 class="scan"><span class="ln" data-text="Send it exactly">Send it exactly</span> <span class="ln cool" data-text="as you shot it.">as you shot it.</span></h2>
+      <p>Long takes, mistakes, background noise. Upload straight from your phone or computer, no account needed.</p>
+    </article>
+    <article class="view-copy" data-view="2">
+      <h2 class="scan"><span class="ln" data-text="We take it apart">We take it apart</span> <span class="ln hot" data-text="and keep the good part.">and keep the good part.</span></h2>
+      <p>Every clip is checked. The pauses, repeats and slow moments go. What holds attention stays.</p>
+    </article>
+    <article class="view-copy" data-view="3">
+      <h2 class="scan"><span class="ln" data-text="Then it comes">Then it comes</span> <span class="ln cool" data-text="back together.">back together.</span></h2>
+      <p>Captions, music, sound effects, motion and color, built around your brand and your reference videos.</p>
+    </article>
+    <article class="view-copy" data-view="4">
+      <h2 class="scan"><span class="ln" data-text="Ready to">Ready to</span> <span class="ln hot" data-text="post.">post.</span></h2>
+      <p>Review the first version, tell us what to change, and download a final file sized for your platform.</p>
+      <div class="acts"><a href="/start/" class="btn btn-main">Send your footage</a><a href="#work" class="btn">See our work</a></div>
+    </article>
+  </div>
+  <nav class="views" aria-label="Views">
+    <button type="button" data-goto="0">Your footage</button>
+    <button type="button" data-goto="1">Raw clips</button>
+    <button type="button" data-goto="2">The cut</button>
+    <button type="button" data-goto="3">The finish</button>
+    <button type="button" data-goto="4">Ready to post</button>
+  </nav>
+  <div class="hero-foot">
+    <button id="inspect" type="button" aria-pressed="false">Look inside</button>
+    <div class="strip" aria-hidden="true"><div><span>Reels</span><span>Podcasts</span><span>YouTube</span><span>Event films</span><span>Captions</span><span>Motion graphics</span><span>AI video</span><span>Color</span><span>Sound</span><span>Reels</span><span>Podcasts</span><span>YouTube</span><span>Event films</span><span>Captions</span><span>Motion graphics</span><span>AI video</span><span>Color</span><span>Sound</span></div></div>
+  </div>
+</section>
+
+<section id="raw-to-finished" aria-labelledby="rtf-title">
+  <div class="rtf-in">
+    <div class="rtf-stick">
+      <figure class="rtf-frame">
+        <div class="rtf-move">
+          <img class="rtf-l1" src="assets/img/story/lines.webp" srcset="assets/img/story/lines-720.webp 720w, assets/img/story/lines.webp 1200w" sizes="(max-width: 899px) 90vw, 46vw" width="1200" height="1500" alt="" loading="lazy" decoding="async">
+          <svg class="rtf-notes" viewBox="0 0 400 500" aria-hidden="true">
+            <path d="M121 112L176 58H190M196 254L160 226H146M300 352L318 420H326"/>
+            <circle cx="121" cy="112" r="2.5"/><circle cx="196" cy="254" r="2.5"/><circle cx="300" cy="352" r="2.5"/>
+            <text x="194" y="62">Key light</text><text x="142" y="230" text-anchor="end">Microphone</text><text x="330" y="424">Camera</text>
+          </svg>
+          <img class="rtf-l2" src="assets/img/story/raw.webp" srcset="assets/img/story/raw-720.webp 720w, assets/img/story/raw.webp 1200w" sizes="(max-width: 899px) 90vw, 46vw" width="1200" height="1500" alt="" loading="lazy" decoding="async">
+          <img class="rtf-l3" src="assets/img/story/graded.webp" srcset="assets/img/story/graded-720.webp 720w, assets/img/story/graded.webp 1200w" sizes="(max-width: 899px) 90vw, 46vw" width="1200" height="1500" alt="A small filming set: desk, orange chair, microphone on an arm, softbox, and a phone on a tripod, lit by a warm lamp and cool window light." loading="lazy" decoding="async">
         </div>
-    </header>
+        <div class="rtf-l4" aria-hidden="true">
+          <svg viewBox="0 0 400 500">
+            <path class="rtf-safe" d="M9 23V9H23M377 9H391V23M391 477V491H377M23 491H9V477"/>
+            <path class="rtf-hand" d="M8 120C3 72 48 43 92 46c31 3 38 33 28 63-9 30-34 57-62 58C28 167 11 148 8 120Z"/>
+            <path class="rtf-hand" d="M146 176C146 164 141 156 129 150M133 158l-5-8 10-1"/>
+            <path class="rtf-hand" d="M356 68C352 54 343 45 328 42M335 49l-8-7 10-4"/>
+          </svg>
+          <p class="rtf-title">Light a small room</p>
+          <p class="rtf-tag rtf-t1">Warm lamp</p>
+          <p class="rtf-tag rtf-t2">Cool<br>window</p>
+          <p class="rtf-cap">Start with <b>one lamp</b></p>
+        </div>
+        <div class="rtf-edge rtf-e3" aria-hidden="true"><span>Finished</span></div>
+        <div class="rtf-edge rtf-e2" aria-hidden="true"><span>Graded</span></div>
+        <div class="rtf-edge rtf-e1" aria-hidden="true"><span>Raw footage</span></div>
+      </figure>
+    </div>
+    <div class="rtf-copy">
+      <header>
+        <h2 id="rtf-title">From raw to finished</h2>
+        <p>One frame, four stages: the plan, the footage as shot, the grade, then the title and captions.</p>
+      </header>
+      <article><h3>Short-form editing</h3><p>Reels, Shorts and TikToks from talking-head, product or event footage, with captions and pacing made for mobile.</p></article>
+      <article><h3>Long-form and podcasts</h3><p>YouTube videos and full podcast episodes cleaned up, tightened and finished with titles, music and color.</p></article>
+      <article><h3>Motion and AI visuals</h3><p>Animated titles, logo reveals and AI-generated b&#8209;roll when your footage needs more to look at.</p></article>
+    </div>
+  </div>
+</section>
 
-    <main>
-        <section class="hero" id="home">
-            <div>
-                <div class="badge"><i></i> Taking new projects</div>
-                <p class="meta">[ Video editing for creators, coaches and businesses ]</p>
-                <h1>Send your footage.<br><span class="accent">Get back a post-ready video.</span></h1>
-                <p class="sub">You know your subject. We make people stop and watch it. Upload your raw clips, tell us what you need, and get an edit with cuts, captions, music and color, ready to post.</p>
-                <div class="hero-actions">
-                    <a href="/start/" class="btn btn-primary btn-hero">Send your footage →</a>
-                    <a href="#quote" class="btn">Free test edit</a>
-                </div>
-                <p class="hero-note">No account needed · $8 per short-form edit · First version in 24 hours on eligible projects, once accepted</p>
-                <p class="hero-trust"><a href="https://www.upwork.com/freelancers/~015fe2fc26d880e899?mp_source=share" target="_blank" rel="noopener noreferrer">See our client reviews on Upwork ↗</a></p>
-            </div>
-            <div>
-                <div class="video-frame">
-                    <iframe src="https://www.youtube.com/embed/EC89e9Tff9w?rel=0&modestbranding=1&playsinline=1" title="Sample edit" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-                </div>
-            </div>
-        </section>
+<section id="inside-the-edit" aria-labelledby="ite-title">
+  <div class="ite-pin">
+    <div class="ite-top">
+      <div class="ite-copy">
+        <h2 id="ite-title">Inside the edit</h2>
+        <p class="ite-lead">38 seconds of raw clips become a 24-second video.</p>
+        <ol class="ite-steps"><li data-step="cut"><button type="button">Cut</button><p>Pauses, retakes and false starts come out, so the point arrives sooner.</p></li><li data-step="cap"><button type="button">Caption</button><p>Each line appears as it is spoken, sized to read on a phone.</p></li><li data-step="sound"><button type="button">Sound</button><p>Music goes in under the voice, with the cuts sitting on its beats.</p></li><li data-step="colour"><button type="button">Color</button><p>Flat clips get contrast and color, matched from shot to shot.</p></li></ol>
+      </div>
+      <figure class="ite-view" data-frames="50,50,2.0;21,12,1.5;-38,45,1.9;-4.6,-11.5,2.3;-66.15,-43.2,2.7;0,0,1.0">
+        <div class="ite-screen">
+          <div class="ite-pics"><img class="ite-raw" src="assets/img/story/raw-720.webp" width="720" height="900" alt="" loading="lazy" decoding="async"><img class="ite-graded" src="assets/img/story/graded-720.webp" width="720" height="900" alt="" loading="lazy" decoding="async"></div>
+          <p class="ite-say" aria-hidden="true"><span data-i="0">One lamp first</span><span data-i="1">Aim it down</span><span data-i="2">Window fills in</span><span data-i="3">Mic out of frame</span><span data-i="4">Go vertical</span><span data-i="5" class=is-on>Press record</span></p>
+          <div class="ite-run" aria-hidden="true"><i></i></div>
+        </div>
+        <figcaption>Graded</figcaption>
+      </figure>
+    </div>
+    <div class="ite-line">
+      <p class="ite-alt">Editing timeline: six raw clips, 38 seconds long. Fourteen seconds of pauses and retakes are cut, then captions, music and color are added to the 24 seconds that remain.</p>
+      <svg class="tl tl-h" viewBox="0 0 1200 282" data-s="29" data-axis="x" aria-hidden="true" focusable="false"><g class="tl-lanes"><rect class="tl-lane" x="92" y="52" width="1102" height="74" rx="3"/><text class="tl-name" x="0" y="94" text-anchor="start">Video</text><rect class="tl-lane" x="92" y="176" width="1102" height="38" rx="3"/><text class="tl-name" x="0" y="200" text-anchor="start">Voice</text><rect class="tl-lane" x="92" y="136" width="1102" height="30" rx="3"/><text class="tl-name" x="0" y="156" text-anchor="start">Captions</text><rect class="tl-lane" x="92" y="224" width="1102" height="48" rx="3"/><text class="tl-name" x="0" y="253" text-anchor="start">Music</text></g><g class="tl-ruler"><path class="tl-ticks" d="M92 20V30M121 25V30M150 25V30M179 25V30M208 25V30M237 20V30M266 25V30M295 25V30M324 25V30M353 25V30M382 20V30M411 25V30M440 25V30M469 25V30M498 25V30M527 20V30M556 25V30M585 25V30M614 25V30M643 25V30M672 20V30M701 25V30M730 25V30M759 25V30M788 25V30M817 20V30M846 25V30M875 25V30M904 25V30M933 25V30M962 20V30M991 25V30M1020 25V30M1049 25V30M1078 25V30M1107 20V30M1136 25V30M1165 25V30M1194 25V30"/><text class="tl-num" x="97" y="17" text-anchor="start">0:00</text><text class="tl-num" x="242" y="17" text-anchor="start">0:05</text><text class="tl-num" x="387" y="17" text-anchor="start">0:10</text><text class="tl-num" x="532" y="17" text-anchor="start">0:15</text><text class="tl-num" x="677" y="17" text-anchor="start">0:20</text><text class="tl-num" x="822" y="17" text-anchor="start">0:25</text><text class="tl-num" x="967" y="17" text-anchor="start">0:30</text><text class="tl-num" x="1112" y="17" text-anchor="start">0:35</text></g><g class="tl-gone"><rect class="tl-ghost" x="798" y="52" width="396" height="220" rx="4"/><text class="tl-big" x="996" y="160" text-anchor="middle">14 seconds gone</text><text class="tl-sub" x="996" y="187" text-anchor="middle">Pauses, retakes, false starts</text></g><g class="tl-cut" data-i="0"><rect class="tl-cutbox" x="92.75" y="52" width="56.5" height="74" rx="3"/><text class="tl-why" x="121" y="85.5" text-anchor="middle">settling</text><text class="tl-why" x="121" y="100.5" text-anchor="middle">in</text><g class="tl-voice tl-quiet"><path d="M93.81 193.86V196.14M97.44 192.15V197.85M101.06 192.38V197.62M104.69 193.42V196.58M108.31 193.3V196.7M111.94 193.51V196.49M115.56 193.6V196.4M119.19 193.29V196.71M122.81 193.63V196.37M126.44 193.49V196.51M130.06 193.31V196.69M133.69 193.75V196.25M137.31 192.33V197.67M140.94 192.18V197.82M144.56 193.78V196.22M148.19 192.11V197.89" stroke-width="1.9"/></g><g class="tl-blade"><path class="tl-bl" d="M92 47L92 214"/><path class="tl-bl" d="M150 47L150 214"/></g></g><g class="tl-cut" data-i="1"><rect class="tl-cutbox" x="208.75" y="52" width="56.5" height="74" rx="3"/><text class="tl-why" x="237" y="85.5" text-anchor="middle">long</text><text class="tl-why" x="237" y="100.5" text-anchor="middle">pause</text><g class="tl-voice tl-quiet"><path d="M209.81 192.26V197.74M213.44 192.24V197.76M217.06 193.65V196.35M220.69 192.07V197.93M224.31 193.46V196.54M227.94 193.67V196.33M231.56 193.29V196.71M235.19 193.56V196.44M238.81 193.55V196.45M242.44 193.29V196.71M246.06 193.68V196.32M249.69 193.45V196.55M253.31 192.08V197.92M256.94 193.7V196.3M260.56 192.22V197.78M264.19 192.29V197.71" stroke-width="1.9"/></g><g class="tl-blade"><path class="tl-bl" d="M208 47L208 214"/><path class="tl-bl" d="M266 47L266 214"/></g></g><g class="tl-cut" data-i="2"><rect class="tl-cutbox" x="295.75" y="52" width="85.5" height="74" rx="3"/><text class="tl-why" x="338.5" y="85.5" text-anchor="middle">second</text><text class="tl-why" x="338.5" y="100.5" text-anchor="middle">try</text><g class="tl-voice tl-quiet"><path d="M296.81 192.13V197.87M300.44 193.83V196.17M304.06 192.16V197.84M307.69 192.36V197.64M311.31 193.74V196.26M314.94 193.3V196.7M318.56 193.5V196.5M322.19 193.61V196.39M325.81 193.29V196.71M329.44 193.62V196.38M333.06 193.5V196.5M336.69 193.31V196.69M340.31 193.47V196.53M343.94 192.35V197.65M347.56 192.17V197.83M351.19 193.81V196.19M354.81 193.34V196.66M358.44 193.43V196.57M362.06 193.71V196.29M365.69 193.3V196.7M369.31 193.52V196.48M372.94 193.59V196.41M376.56 193.29V196.71M380.19 193.64V196.36" stroke-width="1.9"/></g><g class="tl-blade"><path class="tl-bl" d="M295 47L295 214"/><path class="tl-bl" d="M382 47L382 214"/></g></g><g class="tl-cut" data-i="3"><rect class="tl-cutbox" x="440.75" y="52" width="56.5" height="74" rx="3"/><text class="tl-why" x="469" y="85.5" text-anchor="middle">um,</text><text class="tl-why" x="469" y="100.5" text-anchor="middle">so</text><g class="tl-voice tl-quiet"><path d="M441.81 193.59V196.41M445.44 192.28V197.72M449.06 192.23V197.77M452.69 193.69V196.31M456.31 193.33V196.67M459.94 193.45V196.55M463.56 193.68V196.32M467.19 193.29V196.71M470.81 193.55V196.45M474.44 193.56V196.44M478.06 193.29V196.71M481.69 193.67V196.33M485.31 192.51V197.49M488.94 192.07V197.93M492.56 193.67V196.33M496.19 192.24V197.76" stroke-width="1.9"/></g><g class="tl-blade"><path class="tl-bl" d="M440 47L440 214"/><path class="tl-bl" d="M498 47L498 214"/></g></g><g class="tl-cut" data-i="4"><rect class="tl-cutbox" x="556.75" y="52" width="56.5" height="74" rx="3"/><text class="tl-why" x="585" y="85.5" text-anchor="middle">phone</text><text class="tl-why" x="585" y="100.5" text-anchor="middle">buzzes</text><g class="tl-voice tl-quiet"><path d="M557.81 192.42V197.58M561.44 192.12V197.88M565.06 193.8V196.2M568.69 192.17V197.83M572.31 193.4V196.6M575.94 193.75V196.25M579.56 193.31V196.69M583.19 193.5V196.5M586.81 193.62V196.38M590.44 193.29V196.71M594.06 193.61V196.39M597.69 193.51V196.49M601.31 192.01V197.99M604.94 193.44V196.56M608.56 192.37V197.63M612.19 192.15V197.85" stroke-width="1.9"/></g><g class="tl-blade"><path class="tl-bl" d="M556 47L556 214"/><path class="tl-bl" d="M614 47L614 214"/></g></g><g class="tl-cut" data-i="5"><rect class="tl-cutbox" x="643.75" y="52" width="85.5" height="74" rx="3"/><text class="tl-why" x="686.5" y="85.5" text-anchor="middle">false</text><text class="tl-why" x="686.5" y="100.5" text-anchor="middle">start</text><g class="tl-voice tl-quiet"><path d="M644.81 192.04V197.96M648.44 193.56V196.44M652.06 192.3V197.7M655.69 192.21V197.79M659.31 193.82V196.18M662.94 193.33V196.67M666.56 193.44V196.56M670.19 193.69V196.31M673.81 193.3V196.7M677.44 193.55V196.45M681.06 193.57V196.43M684.69 193.29V196.71M688.31 193.21V196.79M691.94 192.53V197.47M695.56 192.06V197.94M699.19 193.64V196.36M702.81 193.38V196.62M706.44 193.38V196.62M710.06 193.79V196.21M713.69 193.32V196.68M717.31 193.46V196.54M720.94 193.66V196.34M724.56 193.29V196.71M728.19 193.57V196.43" stroke-width="1.9"/></g><g class="tl-blade"><path class="tl-bl" d="M643 47L643 214"/><path class="tl-bl" d="M730 47L730 214"/></g></g><g class="tl-keep" data-i="0"><rect class="tl-back" x="92" y="52" width="116" height="74" rx="0"/><svg x="93.25" y="52" width="113.5" height="74" viewBox="0 87 500 325.99" preserveAspectRatio="xMidYMid slice"><image class="tl-raw" href="assets/img/story/raw-720.webp" width="1000" height="1250" preserveAspectRatio="none"/><image class="tl-graded" href="assets/img/story/graded-720.webp" width="1000" height="1250" preserveAspectRatio="none"/></svg><rect class="tl-edge" x="93.25" y="52" width="113.5" height="74" rx="2"/><g class="tl-voice"><path d="M93.81 193.67V196.33M97.44 185.92V204.08M101.06 183.33V206.67M104.69 177.02V212.98M108.31 185.37V204.63M111.94 188.12V201.88M115.56 183.65V206.35M119.19 178.05V211.95M122.81 179.61V210.39M126.44 183.83V206.17M130.06 187.94V202.06M133.69 183.25V206.75M137.31 177.17V212.83M140.94 182.21V207.79M144.56 182.66V207.34M148.19 189.68V200.32M151.81 179.74V210.26M155.44 184.53V205.47M159.06 177.42V212.58M162.69 187.44V202.56M166.31 186.23V203.77M169.94 183.92V206.08M173.56 176.91V213.09M177.19 181.47V208.53M180.81 184.45V205.55M184.44 186.98V203.02M188.06 181.2V208.8M191.69 177.85V212.15M195.31 181.47V208.53M198.94 186.28V203.72M202.56 190.99V199.01M206.19 190.53V199.47" stroke-width="1.9"/></g></g><g class="tl-keep" data-i="1"><rect class="tl-back" x="208" y="52" width="87" height="74" rx="0"/><svg x="209.25" y="52" width="84.5" height="74" viewBox="26.67 233.09 666.67 583.83" preserveAspectRatio="xMidYMid slice"><image class="tl-raw" href="assets/img/story/raw-720.webp" width="1000" height="1250" preserveAspectRatio="none"/><image class="tl-graded" href="assets/img/story/graded-720.webp" width="1000" height="1250" preserveAspectRatio="none"/></svg><rect class="tl-edge" x="209.25" y="52" width="84.5" height="74" rx="2"/><g class="tl-voice"><path d="M209.81 192.37V197.63M213.44 187.35V202.65M217.06 186.59V203.41M220.69 186.65V203.35M224.31 177.46V212.54M227.94 183.71V206.29M231.56 179.86V210.14M235.19 190.26V199.74M238.81 182.32V207.68M242.44 183.1V206.9M246.06 176.8V213.2M249.69 184.09V205.91M253.31 187.89V202.11M256.94 184.25V205.75M260.56 178.83V211.17M264.19 178.77V211.23M267.81 183.13V206.87M271.44 188.51V201.49M275.06 184.55V205.45M278.69 177.29V212.71M282.31 182.37V207.63M285.94 183.59V206.41M289.56 192.69V197.31M293.19 191.07V198.93" stroke-width="1.9"/></g></g><g class="tl-keep" data-i="2"><rect class="tl-back" x="295" y="52" width="145" height="74" rx="0"/><svg x="296.25" y="52" width="142.5" height="74" viewBox="436.84 163.34 526.32 273.31" preserveAspectRatio="xMidYMid slice"><image class="tl-raw" href="assets/img/story/raw-720.webp" width="1000" height="1250" preserveAspectRatio="none"/><image class="tl-graded" href="assets/img/story/graded-720.webp" width="1000" height="1250" preserveAspectRatio="none"/></svg><rect class="tl-edge" x="296.25" y="52" width="142.5" height="74" rx="2"/><g class="tl-voice"><path d="M296.81 193.59V196.41M300.44 186.8V203.2M304.06 177.56V212.44M307.69 180.83V209.17M311.31 185.76V204.24M314.94 185.69V204.31M318.56 181.68V208.32M322.19 177.05V212.95M325.81 182.97V207.03M329.44 185.08V204.92M333.06 187.92V202.08M336.69 178.11V211.89M340.31 184.21V205.79M343.94 178.85V211.15M347.56 189.11V200.89M351.19 183.72V206.28M354.81 183.02V206.98M358.44 176.79V213.21M362.06 182.85V207.15M365.69 186.66V203.34M369.31 185.01V204.99M372.94 179.77V210.23M376.56 178.1V211.9M380.19 182.6V207.4M383.81 187V203M387.44 185.88V204.12M391.06 177.63V212.37M394.69 182.7V207.3M398.31 180.08V209.92M401.94 190.45V199.55M405.56 182.07V207.93M409.19 184.03V205.97M412.81 176.55V213.45M416.44 184.97V205.03M420.06 187.91V202.09M423.69 184.74V205.26M427.31 178.15V211.85M430.94 182.15V207.85M434.56 188.16V201.84M438.19 193.32V196.68" stroke-width="1.9"/></g></g><g class="tl-keep" data-i="3"><rect class="tl-back" x="440" y="52" width="116" height="74" rx="0"/><svg x="441.25" y="52" width="113.5" height="74" viewBox="302.61 545.76 434.78 283.47" preserveAspectRatio="xMidYMid slice"><image class="tl-raw" href="assets/img/story/raw-720.webp" width="1000" height="1250" preserveAspectRatio="none"/><image class="tl-graded" href="assets/img/story/graded-720.webp" width="1000" height="1250" preserveAspectRatio="none"/></svg><rect class="tl-edge" x="441.25" y="52" width="113.5" height="74" rx="2"/><g class="tl-voice"><path d="M441.81 193.34V196.66M445.44 186.52V203.48M449.06 190.57V199.43M452.69 180.18V209.82M456.31 182.81V207.19M459.94 177.54V212.46M463.56 185.84V204.16M467.19 187.11V202.89M470.81 182.75V207.25M474.44 178.06V211.94M478.06 179.77V210.23M481.69 184.85V205.15M485.31 186.82V203.18M488.94 182.86V207.14M492.56 176.85V213.15M496.19 182.89V207.11M499.81 183.61V206.39M503.44 189.15V200.85M507.06 178.95V211.05M510.69 184.31V205.69M514.31 178.02V211.98M517.94 187.89V202.11M521.56 185.2V204.8M525.19 183.11V206.89M528.81 177V213M532.44 181.68V208.32M536.06 185.54V204.46M539.69 185.91V204.09M543.31 180.84V209.16M546.94 180.51V209.49M550.56 187.92V202.08M554.19 192.36V197.64" stroke-width="1.9"/></g></g><g class="tl-keep" data-i="4"><rect class="tl-back" x="556" y="52" width="87" height="74" rx="0"/><svg x="557.25" y="52" width="84.5" height="74" viewBox="559.81 662.83 370.37 324.35" preserveAspectRatio="xMidYMid slice"><image class="tl-raw" href="assets/img/story/raw-720.webp" width="1000" height="1250" preserveAspectRatio="none"/><image class="tl-graded" href="assets/img/story/graded-720.webp" width="1000" height="1250" preserveAspectRatio="none"/></svg><rect class="tl-edge" x="557.25" y="52" width="84.5" height="74" rx="2"/><g class="tl-voice"><path d="M557.81 193.3V196.7M561.44 185.53V204.47M565.06 177.45V212.55M568.69 184.1V205.9M572.31 187.63V202.37M575.94 186.22V203.78M579.56 176.95V213.05M583.19 184.2V205.8M586.81 180.72V209.28M590.44 190.79V199.21M594.06 181.42V208.58M597.69 182.49V207.51M601.31 177.22V212.78M604.94 184.52V205.48M608.56 188.63V201.37M612.19 183.28V206.72M615.81 178.74V211.26M619.44 178.84V211.16M623.06 184.1V205.9M626.69 188.05V201.95M630.31 184.11V205.89M633.94 179.89V210.11M637.56 188.32V201.68M641.19 191.45V198.55" stroke-width="1.9"/></g></g><g class="tl-keep" data-i="5"><rect class="tl-back" x="643" y="52" width="145" height="74" rx="0"/><svg x="644.25" y="52" width="142.5" height="74" viewBox="100 417.28 800 415.44" preserveAspectRatio="xMidYMid slice"><image class="tl-raw" href="assets/img/story/raw-720.webp" width="1000" height="1250" preserveAspectRatio="none"/><image class="tl-graded" href="assets/img/story/graded-720.webp" width="1000" height="1250" preserveAspectRatio="none"/></svg><rect class="tl-edge" x="644.25" y="52" width="142.5" height="74" rx="2"/><g class="tl-voice"><path d="M644.81 192.57V197.43M648.44 190.27V199.73M652.06 184.65V205.35M655.69 181.6V208.4M659.31 177.78V212.22M662.94 181.18V208.82M666.56 186.83V203.17M670.19 184.61V205.39M673.81 181.45V208.55M677.44 176.94V213.06M681.06 183.77V206.23M684.69 186.1V203.9M688.31 187.46V202.54M691.94 177.49V212.51M695.56 184.62V205.38M699.19 179.63V210.37M702.81 189.63V200.37M706.44 182.77V207.23M710.06 182.34V207.66M713.69 177.1V212.9M717.31 183.23V206.77M720.94 187.78V202.22M724.56 183.99V206.01M728.19 179.59V210.41M731.81 178.08V211.92M735.44 183.5V206.5M739.06 188V202M742.69 185.39V204.61M746.31 177.1V212.9M749.94 183.21V206.79M753.56 180.92V209.08M757.19 191.23V198.77M760.81 181.14V208.86M764.44 183.45V206.55M768.06 176.95V213.05M771.69 185.35V204.65M775.31 188.24V201.76M778.94 185.67V204.33M782.56 185.57V204.43M786.19 190.73V199.27" stroke-width="1.9"/></g></g><g class="tl-grade"><rect class="tl-gr tl-gr0" x="93" y="40" width="114" height="6" rx="1.5" data-i="0"/><rect class="tl-gr tl-gr1" x="209" y="40" width="85" height="6" rx="1.5" data-i="1"/><rect class="tl-gr tl-gr0" x="296" y="40" width="143" height="6" rx="1.5" data-i="2"/><rect class="tl-gr tl-gr1" x="441" y="40" width="114" height="6" rx="1.5" data-i="3"/><rect class="tl-gr tl-gr0" x="557" y="40" width="85" height="6" rx="1.5" data-i="4"/><rect class="tl-gr tl-gr1" x="644" y="40" width="143" height="6" rx="1.5" data-i="5"/></g><g class="tl-cap" data-i="0"><rect class="tl-capbox" x="94" y="136" width="112" height="30" rx="3"/><text class="tl-say" x="150" y="155.6" text-anchor="middle">One lamp first</text></g><g class="tl-cap" data-i="1"><rect class="tl-capbox" x="210" y="136" width="83" height="30" rx="3"/><text class="tl-say" x="251.5" y="155.6" text-anchor="middle">Aim it down</text></g><g class="tl-cap" data-i="2"><rect class="tl-capbox" x="297" y="136" width="141" height="30" rx="3"/><text class="tl-say" x="367.5" y="155.6" text-anchor="middle">Window fills in</text></g><g class="tl-cap" data-i="3"><rect class="tl-capbox" x="442" y="136" width="112" height="30" rx="3"/><text class="tl-say" x="498" y="155.6" text-anchor="middle">Mic out of frame</text></g><g class="tl-cap" data-i="4"><rect class="tl-capbox" x="558" y="136" width="83" height="30" rx="3"/><text class="tl-say" x="599.5" y="155.6" text-anchor="middle">Go vertical</text></g><g class="tl-cap" data-i="5"><rect class="tl-capbox" x="645" y="136" width="141" height="30" rx="3"/><text class="tl-say" x="715.5" y="155.6" text-anchor="middle">Press record</text></g><g class="tl-bar" data-i="0"><path d="M93.81 234.55V261.45M97.44 241.06V254.94M101.06 243.78V252.22M104.69 244.91V251.09M108.31 237.68V258.32M111.94 242.37V253.63M115.56 244.32V251.68M119.19 245.14V250.86M122.81 237.68V258.32M126.44 242.37V253.63M130.06 244.32V251.68M133.69 245.14V250.86M137.31 237.68V258.32M140.94 242.37V253.63M144.56 244.32V251.68M148.19 245.14V250.86" stroke-width="1.9"/></g><g class="tl-bar" data-i="1"><path d="M151.81 234.55V261.45M155.44 241.06V254.94M159.06 243.78V252.22M162.69 244.91V251.09M166.31 237.68V258.32M169.94 242.37V253.63M173.56 244.32V251.68M177.19 245.14V250.86M180.81 237.68V258.32M184.44 242.37V253.63M188.06 244.32V251.68M191.69 245.14V250.86M195.31 237.68V258.32M198.94 242.37V253.63M202.56 244.32V251.68M206.19 245.14V250.86" stroke-width="1.9"/></g><g class="tl-bar" data-i="2"><path d="M209.81 234.55V261.45M213.44 241.06V254.94M217.06 243.78V252.22M220.69 244.91V251.09M224.31 237.68V258.32M227.94 242.37V253.63M231.56 244.32V251.68M235.19 245.14V250.86M238.81 237.68V258.32M242.44 242.37V253.63M246.06 244.32V251.68M249.69 245.14V250.86M253.31 237.68V258.32M256.94 242.37V253.63M260.56 244.32V251.68M264.19 245.14V250.86" stroke-width="1.9"/></g><g class="tl-bar" data-i="3"><path d="M267.81 234.55V261.45M271.44 241.06V254.94M275.06 243.78V252.22M278.69 244.91V251.09M282.31 237.68V258.32M285.94 242.37V253.63M289.56 244.32V251.68M293.19 245.14V250.86M296.81 237.68V258.32M300.44 242.37V253.63M304.06 244.32V251.68M307.69 245.14V250.86M311.31 237.68V258.32M314.94 242.37V253.63M318.56 244.32V251.68M322.19 245.14V250.86" stroke-width="1.9"/></g><g class="tl-bar" data-i="4"><path d="M325.81 234.55V261.45M329.44 241.06V254.94M333.06 243.78V252.22M336.69 244.91V251.09M340.31 237.68V258.32M343.94 242.37V253.63M347.56 244.32V251.68M351.19 245.14V250.86M354.81 237.68V258.32M358.44 242.37V253.63M362.06 244.32V251.68M365.69 245.14V250.86M369.31 237.68V258.32M372.94 242.37V253.63M376.56 244.32V251.68M380.19 245.14V250.86" stroke-width="1.9"/></g><g class="tl-bar" data-i="5"><path d="M383.81 234.55V261.45M387.44 241.06V254.94M391.06 243.78V252.22M394.69 244.91V251.09M398.31 237.68V258.32M401.94 242.37V253.63M405.56 244.32V251.68M409.19 245.14V250.86M412.81 237.68V258.32M416.44 242.37V253.63M420.06 244.32V251.68M423.69 245.14V250.86M427.31 237.68V258.32M430.94 242.37V253.63M434.56 244.32V251.68M438.19 245.14V250.86" stroke-width="1.9"/></g><g class="tl-bar" data-i="6"><path d="M441.81 234.55V261.45M445.44 241.06V254.94M449.06 243.78V252.22M452.69 244.91V251.09M456.31 237.68V258.32M459.94 242.37V253.63M463.56 244.32V251.68M467.19 245.14V250.86M470.81 237.68V258.32M474.44 242.37V253.63M478.06 244.32V251.68M481.69 245.14V250.86M485.31 237.68V258.32M488.94 242.37V253.63M492.56 244.32V251.68M496.19 245.14V250.86" stroke-width="1.9"/></g><g class="tl-bar" data-i="7"><path d="M499.81 234.55V261.45M503.44 241.06V254.94M507.06 243.78V252.22M510.69 244.91V251.09M514.31 237.68V258.32M517.94 242.37V253.63M521.56 244.32V251.68M525.19 245.14V250.86M528.81 237.68V258.32M532.44 242.37V253.63M536.06 244.32V251.68M539.69 245.14V250.86M543.31 237.68V258.32M546.94 242.37V253.63M550.56 244.32V251.68M554.19 245.14V250.86" stroke-width="1.9"/></g><g class="tl-bar" data-i="8"><path d="M557.81 234.55V261.45M561.44 241.06V254.94M565.06 243.78V252.22M568.69 244.91V251.09M572.31 237.68V258.32M575.94 242.37V253.63M579.56 244.32V251.68M583.19 245.14V250.86M586.81 237.68V258.32M590.44 242.37V253.63M594.06 244.32V251.68M597.69 245.14V250.86M601.31 237.68V258.32M604.94 242.37V253.63M608.56 244.32V251.68M612.19 245.14V250.86" stroke-width="1.9"/></g><g class="tl-bar" data-i="9"><path d="M615.81 234.55V261.45M619.44 241.06V254.94M623.06 243.78V252.22M626.69 244.91V251.09M630.31 237.68V258.32M633.94 242.37V253.63M637.56 244.32V251.68M641.19 245.14V250.86M644.81 231.35V264.65M648.44 238.91V257.09M652.06 242.07V253.93M655.69 243.38V252.62M659.31 231.35V264.65M662.94 238.91V257.09M666.56 242.07V253.93M670.19 243.38V252.62" stroke-width="1.9"/></g><g class="tl-bar" data-i="10"><path d="M673.81 226.31V269.69M677.44 236.81V259.19M681.06 241.19V254.81M684.69 243.02V252.98M688.31 231.35V264.65M691.94 238.91V257.09M695.56 242.07V253.93M699.19 243.38V252.62M702.81 231.35V264.65M706.44 238.91V257.09M710.06 242.07V253.93M713.69 243.38V252.62M717.31 231.35V264.65M720.94 238.91V257.09M724.56 242.07V253.93M728.19 243.38V252.62" stroke-width="1.9"/></g><g class="tl-bar" data-i="11"><path d="M731.81 226.31V269.69M735.44 236.81V259.19M739.06 241.19V254.81M742.69 243.02V252.98M746.31 231.35V264.65M749.94 238.91V257.09M753.56 242.07V253.93M757.19 243.38V252.62M760.81 231.35V264.65M764.44 238.91V257.09M768.06 242.07V253.93M771.69 243.38V252.62M775.31 231.35V264.65M778.94 238.91V257.09M782.56 242.07V253.93M786.19 243.38V252.62" stroke-width="1.9"/></g><g class="tl-beats"><path class="tl-beat" d="M208 52L208 272"/><path class="tl-beat" d="M295 52L295 272"/><path class="tl-beat" d="M440 52L440 272"/><path class="tl-beat" d="M556 52L556 272"/><path class="tl-beat" d="M643 52L643 272"/></g><g class="tl-end"><path class="tl-out" d="M788 2V272"/><rect class="tl-flag" x="742" y="2" width="46" height="23"/><text class="tl-len" x="765" y="19" text-anchor="middle">0:24</text></g><g class="tl-head"><path d="M92 26V272"/><path class="tl-tip" d="M86 18h12v7l-6 6-6-6z"/></g></svg>
+      <svg class="tl tl-v" viewBox="0 0 350 432" data-s="10.6" data-axis="y" aria-hidden="true" focusable="false"><g class="tl-lanes"><rect class="tl-lane" x="50" y="24" width="92" height="402.8" rx="3"/><text class="tl-name" x="50" y="13" text-anchor="start">Video</text><rect class="tl-lane" x="147" y="24" width="24" height="402.8" rx="3"/><text class="tl-name" x="147" y="13" text-anchor="start">Voice</text><rect class="tl-lane" x="186" y="24" width="116" height="402.8" rx="3"/><text class="tl-name" x="186" y="13" text-anchor="start">Captions</text><rect class="tl-lane" x="308" y="24" width="42" height="402.8" rx="3"/><text class="tl-name" x="308" y="13" text-anchor="start">Music</text></g><g class="tl-ruler"><path class="tl-ticks" d="M24 24H34M29 34.6H34M29 45.2H34M29 55.8H34M29 66.4H34M24 77H34M29 87.6H34M29 98.2H34M29 108.8H34M29 119.4H34M24 130H34M29 140.6H34M29 151.2H34M29 161.8H34M29 172.4H34M24 183H34M29 193.6H34M29 204.2H34M29 214.8H34M29 225.4H34M24 236H34M29 246.6H34M29 257.2H34M29 267.8H34M29 278.4H34M24 289H34M29 299.6H34M29 310.2H34M29 320.8H34M29 331.4H34M24 342H34M29 352.6H34M29 363.2H34M29 373.8H34M29 384.4H34M24 395H34M29 405.6H34M29 416.2H34M29 426.8H34"/><text class="tl-num" x="27" y="37" text-anchor="end">0:00</text><text class="tl-num" x="27" y="90" text-anchor="end">0:05</text><text class="tl-num" x="27" y="143" text-anchor="end">0:10</text><text class="tl-num" x="27" y="196" text-anchor="end">0:15</text><text class="tl-num" x="27" y="249" text-anchor="end">0:20</text><text class="tl-num" x="27" y="302" text-anchor="end">0:25</text><text class="tl-num" x="27" y="355" text-anchor="end">0:30</text><text class="tl-num" x="27" y="408" text-anchor="end">0:35</text></g><g class="tl-gone"><rect class="tl-ghost" x="50" y="284.4" width="300" height="142.4" rx="4"/><text class="tl-big" x="200" y="354.6" text-anchor="middle">14 seconds gone</text><text class="tl-sub" x="200" y="376.6" text-anchor="middle">Pauses, retakes, false starts</text></g><g class="tl-cut" data-i="0"><rect class="tl-cutbox" x="50" y="24.75" width="92" height="19.7" rx="3"/><text class="tl-why" x="96" y="38.6" text-anchor="middle">settling in</text><g class="tl-voice tl-quiet"><path d="M158.2 25.32H159.8M157.35 27.98H160.65M157.11 30.62H160.89M157.74 33.27H160.26M158.13 35.92H159.87M157.93 38.58H160.07M157.99 41.22H160.01M158.2 43.88H159.8" stroke-width="1.5"/></g><g class="tl-blade"><path class="tl-bl" d="M45 24L171 24"/><path class="tl-bl" d="M45 45.2L171 45.2"/></g></g><g class="tl-cut" data-i="1"><rect class="tl-cutbox" x="50" y="67.15" width="92" height="19.7" rx="3"/><text class="tl-why" x="96" y="81" text-anchor="middle">long pause</text><g class="tl-voice tl-quiet"><path d="M157.27 67.73H160.73M158.15 70.38H159.85M157.43 73.03H160.57M157.09 75.68H160.91M158.08 78.33H159.92M158.17 80.98H159.83M157.94 83.62H160.06M157.97 86.28H160.03" stroke-width="1.5"/></g><g class="tl-blade"><path class="tl-bl" d="M45 66.4L171 66.4"/><path class="tl-bl" d="M45 87.6L171 87.6"/></g></g><g class="tl-cut" data-i="2"><rect class="tl-cutbox" x="50" y="98.95" width="92" height="30.3" rx="3"/><text class="tl-why" x="96" y="118.1" text-anchor="middle">second try</text><g class="tl-voice tl-quiet"><path d="M157.19 99.53H160.81M157.21 102.17H160.79M158.02 104.83H159.98M157.53 107.48H160.47M157.92 110.12H160.08M158.05 112.78H159.95M158.2 115.42H159.8M157.96 118.08H160.04M157.95 120.72H160.05M158.19 123.38H159.81M158.07 126.03H159.93M157.92 128.68H160.08" stroke-width="1.5"/></g><g class="tl-blade"><path class="tl-bl" d="M45 98.2L171 98.2"/><path class="tl-bl" d="M45 130L171 130"/></g></g><g class="tl-cut" data-i="3"><rect class="tl-cutbox" x="50" y="151.95" width="92" height="19.7" rx="3"/><text class="tl-why" x="96" y="165.8" text-anchor="middle">um, so</text><g class="tl-voice tl-quiet"><path d="M158.11 152.52H159.89M157.25 155.17H160.75M157.15 157.82H160.85M157.9 160.47H160.1M158.09 163.12H159.91M157.92 165.77H160.08M158.02 168.42H159.98M158.2 171.07H159.8" stroke-width="1.5"/></g><g class="tl-blade"><path class="tl-bl" d="M45 151.2L171 151.2"/><path class="tl-bl" d="M45 172.4L171 172.4"/></g></g><g class="tl-cut" data-i="4"><rect class="tl-cutbox" x="50" y="194.35" width="92" height="19.7" rx="3"/><text class="tl-why" x="96" y="208.2" text-anchor="middle">phone buzzes</text><g class="tl-voice tl-quiet"><path d="M157.37 194.92H160.63M158.2 197.57H159.8M157.32 200.22H160.68M157.12 202.88H160.88M158.13 205.53H159.87M158.12 208.17H159.88M157.93 210.82H160.07M158 213.47H160" stroke-width="1.5"/></g><g class="tl-blade"><path class="tl-bl" d="M45 193.6L171 193.6"/><path class="tl-bl" d="M45 214.8L171 214.8"/></g></g><g class="tl-cut" data-i="5"><rect class="tl-cutbox" x="50" y="226.15" width="92" height="30.3" rx="3"/><text class="tl-why" x="96" y="245.3" text-anchor="middle">false start</text><g class="tl-voice tl-quiet"><path d="M157.13 226.72H160.87M157.29 229.38H160.71M158.19 232.03H159.81M157.41 234.68H160.59M157.92 237.33H160.08M158.09 239.97H159.91M158.16 242.62H159.84M157.94 245.28H160.06M157.98 247.93H160.02M158.2 250.58H159.8M158.03 253.22H159.97M157.92 255.88H160.08" stroke-width="1.5"/></g><g class="tl-blade"><path class="tl-bl" d="M45 225.4L171 225.4"/><path class="tl-bl" d="M45 257.2L171 257.2"/></g></g><g class="tl-keep" data-i="0"><rect class="tl-back" x="50" y="24" width="92" height="42.4" rx="0"/><svg x="50" y="25" width="92" height="40.4" viewBox="0 140.22 500 219.57" preserveAspectRatio="xMidYMid slice"><image class="tl-raw" href="assets/img/story/raw-720.webp" width="1000" height="1250" preserveAspectRatio="none"/><image class="tl-graded" href="assets/img/story/graded-720.webp" width="1000" height="1250" preserveAspectRatio="none"/></svg><rect class="tl-edge" x="50" y="25" width="92" height="40.4" rx="2"/><g class="tl-voice"><path d="M158.16 25.32H159.84M151.63 27.98H166.37M152.92 30.62H165.08M151.83 33.27H166.17M149.28 35.92H168.72M154.54 38.58H163.46M147.74 41.22H170.26M151.21 43.88H166.79M149.36 46.52H168.64M147.9 49.17H170.1M153.46 51.83H164.54M147.58 54.47H170.42M152.34 57.12H165.66M150.28 59.77H167.72M150.45 62.42H167.55M156.47 65.07H161.53" stroke-width="1.5"/></g></g><g class="tl-keep" data-i="1"><rect class="tl-back" x="50" y="66.4" width="92" height="31.8" rx="0"/><svg x="50" y="67.4" width="92" height="29.8" viewBox="26.67 417.03 666.67 215.94" preserveAspectRatio="xMidYMid slice"><image class="tl-raw" href="assets/img/story/raw-720.webp" width="1000" height="1250" preserveAspectRatio="none"/><image class="tl-graded" href="assets/img/story/graded-720.webp" width="1000" height="1250" preserveAspectRatio="none"/></svg><rect class="tl-edge" x="50" y="67.4" width="92" height="29.8" rx="2"/><g class="tl-voice"><path d="M157.34 67.73H160.66M153.69 70.38H164.31M147.92 73.03H170.08M149.44 75.68H168.56M150.99 78.33H167.01M147.51 80.98H170.49M154.51 83.62H163.49M148.79 86.28H169.21M151.5 88.93H166.5M152.4 91.58H165.6M151.03 94.23H166.97M157.54 96.88H160.46" stroke-width="1.5"/></g></g><g class="tl-keep" data-i="2"><rect class="tl-back" x="50" y="98.2" width="92" height="53" rx="0"/><svg x="50" y="99.2" width="92" height="51" viewBox="436.84 154.12 526.32 291.76" preserveAspectRatio="xMidYMid slice"><image class="tl-raw" href="assets/img/story/raw-720.webp" width="1000" height="1250" preserveAspectRatio="none"/><image class="tl-graded" href="assets/img/story/graded-720.webp" width="1000" height="1250" preserveAspectRatio="none"/></svg><rect class="tl-edge" x="50" y="99.2" width="92" height="51" rx="2"/><g class="tl-voice"><path d="M158.11 99.53H159.89M147.99 102.17H170.01M153.16 104.83H164.84M150.58 107.48H167.42M151.4 110.12H166.6M154.53 112.78H163.47M152.18 115.42H165.82M155.28 118.08H162.72M151.43 120.72H166.57M151.33 123.38H166.67M152.69 126.03H165.31M148.33 128.68H169.67M153.95 131.32H164.05M148.03 133.97H169.97M149.58 136.62H168.42M150.83 139.28H167.17M147.35 141.93H170.65M154.52 144.57H163.48M148.36 147.22H169.64M154.68 149.88H163.32" stroke-width="1.5"/></g></g><g class="tl-keep" data-i="3"><rect class="tl-back" x="50" y="151.2" width="92" height="42.4" rx="0"/><svg x="50" y="152.2" width="92" height="40.4" viewBox="302.61 592.04 434.78 190.93" preserveAspectRatio="xMidYMid slice"><image class="tl-raw" href="assets/img/story/raw-720.webp" width="1000" height="1250" preserveAspectRatio="none"/><image class="tl-graded" href="assets/img/story/graded-720.webp" width="1000" height="1250" preserveAspectRatio="none"/></svg><rect class="tl-edge" x="50" y="152.2" width="92" height="40.4" rx="2"/><g class="tl-voice"><path d="M157.95 152.52H160.05M156.2 155.17H161.8M151.3 157.82H166.7M153.21 160.47H164.79M151.26 163.12H166.74M149.38 165.77H168.62M153.84 168.42H164.16M147.54 171.07H170.46M151.8 173.72H166.2M148.86 176.38H169.14M148.27 179.02H169.73M152.81 181.67H165.19M147.63 184.32H170.37M153.02 186.97H164.98M150.05 189.62H167.95M154.53 192.27H163.47" stroke-width="1.5"/></g></g><g class="tl-keep" data-i="4"><rect class="tl-back" x="50" y="193.6" width="92" height="31.8" rx="0"/><svg x="50" y="194.6" width="92" height="29.8" viewBox="559.81 765.02 370.37 119.97" preserveAspectRatio="xMidYMid slice"><image class="tl-raw" href="assets/img/story/raw-720.webp" width="1000" height="1250" preserveAspectRatio="none"/><image class="tl-graded" href="assets/img/story/graded-720.webp" width="1000" height="1250" preserveAspectRatio="none"/></svg><rect class="tl-edge" x="50" y="194.6" width="92" height="29.8" rx="2"/><g class="tl-voice"><path d="M157.92 194.92H160.08M147.92 197.57H170.08M154.34 200.22H163.66M147.6 202.88H170.4M149.98 205.53H168.02M150.42 208.17H167.58M147.77 210.82H170.23M154.98 213.47H163.02M148.73 216.12H169.27M152.11 218.78H165.89M152.12 221.42H165.88M154.78 224.07H163.22" stroke-width="1.5"/></g></g><g class="tl-keep" data-i="5"><rect class="tl-back" x="50" y="225.4" width="92" height="53" rx="0"/><svg x="50" y="226.4" width="92" height="51" viewBox="100 403.26 800 443.48" preserveAspectRatio="xMidYMid slice"><image class="tl-raw" href="assets/img/story/raw-720.webp" width="1000" height="1250" preserveAspectRatio="none"/><image class="tl-graded" href="assets/img/story/graded-720.webp" width="1000" height="1250" preserveAspectRatio="none"/></svg><rect class="tl-edge" x="50" y="226.4" width="92" height="51" rx="2"/><g class="tl-voice"><path d="M157.46 226.72H160.54M152.46 229.38H165.54M148.13 232.03H169.87M153.84 234.68H164.16M150.44 237.33H167.56M151.91 239.97H166.09M154.24 242.62H163.76M152.44 245.28H165.56M155.61 247.93H162.39M151 250.58H167M151.56 253.22H166.44M152.04 255.88H165.96M148.31 258.52H169.69M154.58 261.18H163.42M147.69 263.82H170.31M150.1 266.48H167.9M150.24 269.12H167.76M147.6 271.77H170.4M154.73 274.43H163.27M153.05 277.07H164.95" stroke-width="1.5"/></g></g><g class="tl-grade"><rect class="tl-gr tl-gr0" x="40" y="25" width="5" height="40.4" rx="1.5" data-i="0"/><rect class="tl-gr tl-gr1" x="40" y="67.4" width="5" height="29.8" rx="1.5" data-i="1"/><rect class="tl-gr tl-gr0" x="40" y="99.2" width="5" height="51" rx="1.5" data-i="2"/><rect class="tl-gr tl-gr1" x="40" y="152.2" width="5" height="40.4" rx="1.5" data-i="3"/><rect class="tl-gr tl-gr0" x="40" y="194.6" width="5" height="29.8" rx="1.5" data-i="4"/><rect class="tl-gr tl-gr1" x="40" y="226.4" width="5" height="51" rx="1.5" data-i="5"/></g><g class="tl-cap" data-i="0"><rect class="tl-capbox" x="186" y="26" width="116" height="38.4" rx="3"/><text class="tl-say" x="194" y="49.7" text-anchor="start">One lamp first</text></g><g class="tl-cap" data-i="1"><rect class="tl-capbox" x="186" y="68.4" width="116" height="27.8" rx="3"/><text class="tl-say" x="194" y="86.8" text-anchor="start">Aim it down</text></g><g class="tl-cap" data-i="2"><rect class="tl-capbox" x="186" y="100.2" width="116" height="49" rx="3"/><text class="tl-say" x="194" y="129.2" text-anchor="start">Window fills in</text></g><g class="tl-cap" data-i="3"><rect class="tl-capbox" x="186" y="153.2" width="116" height="38.4" rx="3"/><text class="tl-say" x="194" y="176.9" text-anchor="start">Mic out of frame</text></g><g class="tl-cap" data-i="4"><rect class="tl-capbox" x="186" y="195.6" width="116" height="27.8" rx="3"/><text class="tl-say" x="194" y="214" text-anchor="start">Go vertical</text></g><g class="tl-cap" data-i="5"><rect class="tl-capbox" x="186" y="227.4" width="116" height="49" rx="3"/><text class="tl-say" x="194" y="256.4" text-anchor="start">Press record</text></g><g class="tl-bar" data-i="0"><path d="M317.3 25.32H340.7M325.33 27.98H332.67M320.02 30.62H337.98M325.8 33.27H332.2M320.02 35.92H337.98M325.8 38.58H332.2M320.02 41.22H337.98M325.8 43.88H332.2" stroke-width="1.5"/></g><g class="tl-bar" data-i="1"><path d="M317.3 46.53H340.7M325.33 49.18H332.67M320.02 51.83H337.98M325.8 54.48H332.2M320.02 57.12H337.98M325.8 59.78H332.2M320.02 62.42H337.98M325.8 65.08H332.2" stroke-width="1.5"/></g><g class="tl-bar" data-i="2"><path d="M317.3 67.73H340.7M325.33 70.38H332.67M320.02 73.03H337.98M325.8 75.68H332.2M320.02 78.33H337.98M325.8 80.98H332.2M320.02 83.62H337.98M325.8 86.28H332.2" stroke-width="1.5"/></g><g class="tl-bar" data-i="3"><path d="M317.3 88.92H340.7M325.33 91.57H332.67M320.02 94.22H337.98M325.8 96.88H332.2M320.02 99.52H337.98M325.8 102.17H332.2M320.02 104.82H337.98M325.8 107.47H332.2" stroke-width="1.5"/></g><g class="tl-bar" data-i="4"><path d="M317.3 110.12H340.7M325.33 112.77H332.67M320.02 115.42H337.98M325.8 118.08H332.2M320.02 120.72H337.98M325.8 123.38H332.2M320.02 126.02H337.98M325.8 128.68H332.2" stroke-width="1.5"/></g><g class="tl-bar" data-i="5"><path d="M317.3 131.32H340.7M325.33 133.97H332.67M320.02 136.62H337.98M325.8 139.28H332.2M320.02 141.93H337.98M325.8 144.57H332.2M320.02 147.22H337.98M325.8 149.88H332.2" stroke-width="1.5"/></g><g class="tl-bar" data-i="6"><path d="M317.3 152.52H340.7M325.33 155.17H332.67M320.02 157.82H337.98M325.8 160.47H332.2M320.02 163.12H337.98M325.8 165.77H332.2M320.02 168.42H337.98M325.8 171.07H332.2" stroke-width="1.5"/></g><g class="tl-bar" data-i="7"><path d="M317.3 173.72H340.7M325.33 176.38H332.67M320.02 179.03H337.98M325.8 181.68H332.2M320.02 184.33H337.98M325.8 186.97H332.2M320.02 189.62H337.98M325.8 192.28H332.2" stroke-width="1.5"/></g><g class="tl-bar" data-i="8"><path d="M317.3 194.92H340.7M325.33 197.57H332.67M320.02 200.22H337.98M325.8 202.88H332.2M320.02 205.53H337.98M325.8 208.17H332.2M320.02 210.82H337.98M325.8 213.47H332.2" stroke-width="1.5"/></g><g class="tl-bar" data-i="9"><path d="M317.3 216.12H340.7M325.33 218.77H332.67M320.02 221.42H337.98M325.8 224.07H332.2M314.52 226.72H343.48M323.84 229.37H334.16M314.52 232.02H343.48M323.84 234.67H334.16" stroke-width="1.5"/></g><g class="tl-bar" data-i="10"><path d="M310.14 237.32H347.86M323.08 239.97H334.92M314.52 242.62H343.48M323.84 245.28H334.16M314.52 247.93H343.48M323.84 250.57H334.16M314.52 253.22H343.48M323.84 255.88H334.16" stroke-width="1.5"/></g><g class="tl-bar" data-i="11"><path d="M310.14 258.52H347.86M323.08 261.18H334.92M314.52 263.82H343.48M323.84 266.47H334.16M314.52 269.12H343.48M323.84 271.77H334.16M314.52 274.43H343.48M323.84 277.07H334.16" stroke-width="1.5"/></g><g class="tl-beats"><path class="tl-beat" d="M50 66.4L350 66.4"/><path class="tl-beat" d="M50 98.2L350 98.2"/><path class="tl-beat" d="M50 151.2L350 151.2"/><path class="tl-beat" d="M50 193.6L350 193.6"/><path class="tl-beat" d="M50 225.4L350 225.4"/></g><g class="tl-end"><path class="tl-out" d="M0 278.4H350"/><rect class="tl-flag" x="0" y="261.4" width="37" height="17"/><text class="tl-len" x="18.5" y="274.4" text-anchor="middle">0:24</text></g><g class="tl-head"><path d="M34 24H350"/><path class="tl-tip" d="M26 18h7l6 6-6 6h-7z"/></g></svg>
+      <div class="tl-mark" data-mark="cut" style="--x:24.58%;--y:31.56%;--mx:27.43%;--my:22.73%"><button type="button" aria-label="Note on cut" aria-describedby="note-cut"><i></i></button><p class="tl-note" id="note-cut" role="note"><b>Cut</b> The pause before this is gone, and the cut lands on a beat.</p></div><div class="tl-mark" data-mark="cap" style="--x:64.46%;--y:53.55%;--mx:82.31%;--my:58.31%"><button type="button" aria-label="Note on caption" aria-describedby="note-cap"><i></i></button><p class="tl-note" id="note-cap" role="note"><b>Caption</b> One thought per caption. It starts and ends with the spoken line.</p></div><div class="tl-mark" data-mark="sound" style="--x:53.58%;--y:87.94%;--mx:94%;--my:52.18%"><button type="button" aria-label="Note on sound" aria-describedby="note-sound"><i></i></button><p class="tl-note" id="note-sound" role="note"><b>Sound</b> Music stays under the voice, then opens up on the last line.</p></div><div class="tl-mark" data-mark="colour" style="--x:43.92%;--y:21.59%;--mx:19.54%;--my:42.36%"><button type="button" aria-label="Note on color" aria-describedby="note-colour"><i></i></button><p class="tl-note" id="note-colour" role="note"><b>Color</b> Warm lamp, cool window. Every clip matched to the one beside it.</p></div>
+    </div>
+  </div>
+</section>
 
-        <section class="quick-wrap" id="quote">
-            <div class="wrap">
-                <div class="quick">
-                    <div>
-                        <p class="meta">[ Not sure yet? Try us first ]</p>
-                        <h2>Get a free<br><span class="accent">15-second test edit.</span></h2>
-                        <p class="muted">Tell us what you need in 20 seconds. We reply on WhatsApp with a fixed quote and send a free 15-second test edit of your clip, so you see our work on your footage before you pay anything.</p>
-                    </div>
-                    <form class="quick-form" id="quickForm" novalidate>
-                        <label>Your name<input name="name" autocomplete="name" required></label>
-                        <label>Type of video
-                            <select name="type">
-                                <option>Short-form (Reels, TikTok, Shorts)</option>
-                                <option>YouTube video</option>
-                                <option>Podcast</option>
-                                <option>Business or ad video</option>
-                                <option>Event video</option>
-                                <option>AI video or animation</option>
-                                <option>Something else</option>
-                            </select>
-                        </label>
-                        <label>Videos per month
-                            <select name="count">
-                                <option>Just 1 to try</option>
-                                <option>2 to 5</option>
-                                <option>6 to 15</option>
-                                <option>16 or more</option>
-                            </select>
-                        </label>
-                        <label>Your website or social link (optional)<input name="link" inputmode="url" placeholder="instagram.com/yourpage"></label>
-                        <p class="err full" id="quickErr" aria-live="polite"></p>
-                        <button class="btn btn-primary full" type="submit">Get my free test edit on WhatsApp →</button>
-                    </form>
-                </div>
-                <div class="trust">
-                    <div>
-                        <h3>Check our track record on Upwork</h3>
-                        <p>Read what past clients say and look through finished projects on our verified Upwork profile before you send anything.</p>
-                    </div>
-                    <div class="trust-actions">
-                        <a class="btn btn-upwork" href="https://www.upwork.com/freelancers/~015fe2fc26d880e899?mp_source=share" target="_blank" rel="noopener noreferrer">Read reviews on Upwork ↗</a>
-                        <a class="btn" href="https://www.upwork.com/freelancers/~015fe2fc26d880e899?p=2006235290879430656" target="_blank" rel="noopener noreferrer">Upwork project samples ↗</a>
-                    </div>
-                </div>
-            </div>
-        </section>
 
-        <section class="block" id="how">
-            <div class="wrap">
-                <div class="section-head">
-                    <p class="meta">[ How it works ]</p>
-                    <h2>Three steps.<br><span class="accent">Your only job is step one.</span></h2>
-                </div>
-                <div class="grid-3">
-                    <div class="card">
-                        <div class="num">01.</div>
-                        <h3>Send your footage</h3>
-                        <p>Fill in a short brief and upload your files straight from your phone or computer. No account, no sign-up.</p>
-                    </div>
-                    <div class="card">
-                        <div class="num">02.</div>
-                        <h3>Approve the quote</h3>
-                        <p>We review what you sent and email a fixed price and delivery date within one business day. Nothing starts until you say yes.</p>
-                    </div>
-                    <div class="card">
-                        <div class="num">03.</div>
-                        <h3>Review and post</h3>
-                        <p>You get the first version, tell us what to change, and after revisions download the final file ready for your platform.</p>
-                    </div>
-                </div>
-                <div class="center-cta"><a href="/start/" class="btn btn-primary btn-hero">Send your footage →</a></div>
-            </div>
-        </section>
+<section class="block" id="work">
+  <div class="wrap">
+    <div class="head"><h2 class="scan"><span class="ln" data-text="Any style.">Any style.</span> <span class="ln hot" data-text="Edited for your brand.">Edited for your brand.</span></h2>
+      <p>Seen a video you love? Send it as a reference. We match its pacing, captions, transitions and graphics in your own colors, fonts and tone.</p></div>
+    <div class="reel-row wide-row">
+      <article class="work tilt"><div class="media wide"><button class="yt" type="button" data-yt="uzhXwc33WxM" aria-label="Play podcast edit sample"><img loading="lazy" src="https://i.ytimg.com/vi/uzhXwc33WxM/hqdefault.jpg" alt=""><span>Play</span></button></div><h3>Podcast episode edits</h3><p>Full video-podcast episodes for Parenthood Rewritten: multi-camera cuts, titles, captions and clean audio.</p><a class="link" href="https://www.youtube.com/@Parenthoodrewritten/videos" target="_blank" rel="noopener">See the channel</a></article>
+      <article class="work tilt"><div class="media wide"><button class="yt" type="button" data-yt="wj6oTOfvP9w" aria-label="Play faceless YouTube sample"><img loading="lazy" src="https://i.ytimg.com/vi/wj6oTOfvP9w/hqdefault.jpg" alt=""><span>Play</span></button></div><h3>Faceless channel videos</h3><p>Voiceover-led YouTube videos built from stock, graphics and motion design, with no one on camera.</p><a class="link" href="https://www.youtube.com/watch?v=wj6oTOfvP9w" target="_blank" rel="noopener">Watch on YouTube</a></article>
+    </div>
+    <div class="reel-row">
+      <article class="work tilt"><div class="media tall"><button class="yt" type="button" data-yt="EC89e9Tff9w" aria-label="Play short-form sample"><img loading="lazy" src="https://i.ytimg.com/vi/EC89e9Tff9w/hqdefault.jpg" alt=""><span>Play</span></button></div><h3>Short-form edit</h3><p>Fast cuts, captions and sound made for a phone screen.</p><a class="link" href="https://www.youtube.com/watch?v=EC89e9Tff9w" target="_blank" rel="noopener">Watch on YouTube</a></article>
+      <article class="work tilt"><div class="media tall"><iframe loading="lazy" src="https://player.vimeo.com/video/1246341331?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="Realistic AI video sample" allow="fullscreen; picture-in-picture; encrypted-media" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div><h3>Realistic AI video</h3><p>No camera and no shoot. Made from a written idea with our Full AI Video service.</p><a class="link" href="https://vimeo.com/1246341331" target="_blank" rel="noopener">Watch on Vimeo</a></article>
+      <article class="work tilt"><div class="media tall"><iframe loading="lazy" src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F29577794901813049&amp;show_text=0&amp;width=500" title="Animation sample" allow="clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div><h3>Animated short-form</h3><p>Talking-head reel with animated graphics. This one is in Sinhala; the same treatment works in any language.</p><a class="link" href="https://www.facebook.com/reel/29577794901813049" target="_blank" rel="noopener">Open the reel</a></article>
+      <article class="work more"><h3>More on Instagram</h3><p>Event highlight reels paced to music, and short clips cut from long episodes.</p><a class="link" href="https://www.instagram.com/arrambam__/reels/" target="_blank" rel="noopener">Arrambam event reels</a><a class="link" href="https://www.instagram.com/parenthoodrewritten/" target="_blank" rel="noopener">Parenthood Rewritten</a><h3>Client reviews</h3><p>Read what past clients say on our verified Upwork profile before you send anything.</p><a class="link" href="https://www.upwork.com/freelancers/~015fe2fc26d880e899?mp_source=share" target="_blank" rel="noopener noreferrer">Reviews on Upwork</a><a class="link" href="https://www.upwork.com/freelancers/~015fe2fc26d880e899?p=2006235290879430656" target="_blank" rel="noopener noreferrer">Upwork project samples</a></article>
+    </div>
+  </div>
+</section>
 
-        <section class="block" id="work">
-            <div class="wrap">
-                <div class="section-head">
-                    <p class="meta">[ Selected work ]</p>
-                    <h2>Any style.<br><span class="accent">Edited for your brand.</span></h2>
-                    <p class="intro">Podcasts, faceless YouTube videos, event reels, Instagram content, AI video and animation. Here is a sample of each.</p>
-                </div>
-                <div class="style-band">
-                    <h3>Seen a video you love? We can match it.</h3>
-                    <p>Send us any video as a reference and we will edit yours in that style: the pacing, captions, transitions and graphics, rebuilt in your brand's colors, fonts and tone. There is a place for reference links in the upload form.</p>
-                </div>
-                <div class="wide-grid">
-                    <article class="reel-card"><div class="reel-media wide"><iframe loading="lazy" src="https://www.youtube.com/embed/uzhXwc33WxM?rel=0&amp;modestbranding=1" title="Podcast edit sample: Parenthood Rewritten" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div><div class="reel-copy"><span class="reel-kicker">Podcast / YouTube</span><h3>Podcast episode edits</h3><p>Full video-podcast episodes for the Parenthood Rewritten channel: multi-camera cuts, titles, captions and clean audio.</p><a class="reel-link" href="https://www.youtube.com/@Parenthoodrewritten/videos" target="_blank" rel="noopener">See the channel ↗</a></div></article>
-                    <article class="reel-card"><div class="reel-media wide"><iframe loading="lazy" src="https://www.youtube.com/embed/wj6oTOfvP9w?rel=0&amp;modestbranding=1" title="Faceless YouTube video sample" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div><div class="reel-copy"><span class="reel-kicker">Faceless YouTube</span><h3>Faceless channel videos</h3><p>Voiceover-led YouTube videos built from stock, graphics and motion design, with no one on camera.</p><a class="reel-link" href="https://www.youtube.com/watch?v=wj6oTOfvP9w" target="_blank" rel="noopener">Watch on YouTube ↗</a></div></article>
-                </div>
-                <div class="reels-grid">
-                    <article class="reel-card"><div class="reel-media profile"><iframe loading="lazy" src="https://www.instagram.com/arrambam__/embed/" title="Event reels sample: Arrambam on Instagram" scrolling="no" allowtransparency="true"></iframe></div><div class="reel-copy"><span class="reel-kicker">Events / Reels</span><h3>Event reels</h3><p>Highlight reels cut from event footage, paced to music for Instagram.</p><a class="reel-link" href="https://www.instagram.com/arrambam__/reels/" target="_blank" rel="noopener">See the reels ↗</a></div></article>
-                    <article class="reel-card"><div class="reel-media profile"><iframe loading="lazy" src="https://www.instagram.com/parenthoodrewritten/embed/" title="Instagram content sample: Parenthood Rewritten" scrolling="no" allowtransparency="true"></iframe></div><div class="reel-copy"><span class="reel-kicker">Instagram</span><h3>Instagram content</h3><p>Short clips and reels cut from long-form episodes, captioned and sized for the feed.</p><a class="reel-link" href="https://www.instagram.com/parenthoodrewritten/" target="_blank" rel="noopener">See the profile ↗</a></div></article>
-                    <article class="reel-card"><div class="reel-media"><iframe loading="lazy" src="https://player.vimeo.com/video/1246341331?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="Realistic AI video sample" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div><div class="reel-copy"><span class="reel-kicker">AI video</span><h3>Realistic AI video</h3><p>A fully AI-generated video with no camera and no shoot, made from a written idea. This is our Full AI Video service.</p><a class="reel-link" href="https://vimeo.com/1246341331" target="_blank" rel="noopener">Watch on Vimeo ↗</a></div></article>
-                    <article class="reel-card"><div class="reel-media"><iframe loading="lazy" src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F29577794901813049&amp;show_text=0&amp;width=500" title="Animation sample" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div><div class="reel-copy"><span class="reel-kicker">Animation / Motion</span><h3>Animated short-form</h3><p>Talking-head reel with animated graphics and text. This sample is in Sinhala; the same treatment works in any language.</p><a class="reel-link" href="https://www.facebook.com/reel/29577794901813049" target="_blank" rel="noopener">Open the reel ↗</a></div></article>
-                </div>
-                <div class="center-cta">
-                    <p class="muted" style="margin:0 0 1.5rem">Want yours edited like one of these?</p>
-                    <a href="/start/" class="btn btn-primary btn-hero">Send your footage →</a>
-                </div>
-            </div>
-        </section>
+<section class="block quote-block" id="quote">
+  <div class="wrap quote">
+    <div><h2 class="scan"><span class="ln" data-text="See it on your clip">See it on your clip</span> <span class="ln hot" data-text="before you pay.">before you pay.</span></h2>
+      <p>Tell us what you need in 20 seconds. We reply on WhatsApp with a fixed quote and a free 15-second test edit of your own footage.</p></div>
+    <form class="quick-form" id="quickForm" novalidate>
+      <label>Your name<input name="name" autocomplete="name" required></label>
+      <label>Type of video<select name="type"><option>Short-form (Reels, TikTok, Shorts)</option><option>YouTube video</option><option>Podcast</option><option>Business or ad video</option><option>Event video</option><option>AI video or animation</option><option>Something else</option></select></label>
+      <label>Videos per month<select name="count"><option>Just 1 to try</option><option>2 to 5</option><option>6 to 15</option><option>16 or more</option></select></label>
+      <label>Website or social link (optional)<input name="link" inputmode="url" placeholder="instagram.com/yourpage"></label>
+      <p class="err" id="quickErr" aria-live="polite"></p>
+      <button class="btn btn-main" type="submit">Get my free test edit on WhatsApp</button>
+    </form>
+  </div>
+</section>
 
-        <section class="block" id="services">
-            <div class="wrap">
-                <div class="section-head">
-                    <p class="meta">[ What we do ]</p>
-                    <h2>Edits built to hold attention.</h2>
-                </div>
-                <div class="grid-3">
-                    <div class="card">
-                        <div class="num">01.</div>
-                        <h3>Short-form editing</h3>
-                        <p>Reels, Shorts and TikToks from talking-head, product or event footage, with captions and pacing made for mobile.</p>
-                    </div>
-                    <div class="card">
-                        <div class="num">02.</div>
-                        <h3>Long-form and podcasts</h3>
-                        <p>YouTube videos and full podcast episodes cleaned up, tightened and finished with titles, music and color.</p>
-                    </div>
-                    <div class="card">
-                        <div class="num">03.</div>
-                        <h3>Motion and AI visuals</h3>
-                        <p>Animated titles, logo reveals and AI-generated b-roll when your footage needs more to look at.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
+<section class="block" id="how">
+  <div class="wrap">
+    <div class="head"><h2 class="scan"><span class="ln" data-text="Three steps.">Three steps.</span> <span class="ln cool" data-text="Your only job is the first.">Your only job is the first.</span></h2></div>
+    <ol class="steps">
+      <li><h3>Send your footage</h3><p>Fill in a short brief and upload your files straight from your phone or computer. No account, no sign-up.</p></li>
+      <li><h3>Approve the quote</h3><p>We review what you sent and email a fixed price and delivery date within one business day. Nothing starts until you say yes.</p></li>
+      <li><h3>Review and post</h3><p>You get the first version, tell us what to change, and after revisions download the final file ready for your platform.</p></li>
+    </ol>
+  </div>
+</section>
 
-        <section class="block" id="pricing">
-            <div class="wrap">
-                <div class="section-head">
-                    <p class="meta">[ Pricing ]</p>
-                    <h2>Clear prices.<br><span class="accent">A fixed quote before we start.</span></h2>
-                    <p class="intro">All prices in US dollars. Launch pricing. Your exact quote is confirmed after we see the footage and the brief.</p>
-                </div>
-                <div class="price-grid">
-                    <div class="price-card main">
-                        <span class="price-tag">Most popular</span>
-                        <h3>Short-form edit</h3>
-                        <div class="price-now">$8 <small>/ video</small></div>
-                        <p>One video up to 60 seconds, from your footage. First version within 24 hours of project acceptance.</p>
-                        <ul>
-                            <li>Captions and dynamic text</li>
-                            <li>Animations and transitions</li>
-                            <li>Music and sound effects</li>
-                            <li>Color grading</li>
-                        </ul>
-                        <div class="price-extra">Longer videos: $8 per minute</div>
-                    </div>
-                    <div class="price-card">
-                        <span class="price-tag">Edit + AI</span>
-                        <h3>Editing + AI visuals</h3>
-                        <div class="price-now">$15 <small>/ video</small></div>
-                        <p>Your footage plus AI-generated clips or images added to the edit. Up to 60 seconds.</p>
-                    </div>
-                    <div class="price-card">
-                        <span class="price-tag">No footage needed</span>
-                        <h3>Full AI video</h3>
-                        <div class="price-now">$25 <small>/ video</small></div>
-                        <p>No shoot required. Give us the idea and we produce the whole video with AI tools. Up to 60 seconds. <a href="#work" style="color:var(--accent)">See a sample</a></p>
-                    </div>
-                    <div class="price-card">
-                        <span class="price-tag">Long-form</span>
-                        <h3>Podcast episode</h3>
-                        <div class="price-now">$40 <small>/ episode</small></div>
-                        <p>One full episode up to 60 minutes. Short clips cut from the episode are $8 each.</p>
-                    </div>
-                </div>
-                <div class="price-notes">
-                    <div class="price-note"><b>Clips from your podcast</b>Short clips cut from an episode, with captions and music: <span>$8</span> each.</div>
-                    <div class="price-note"><b>24-hour turnaround</b>For eligible projects only. You get the first version within <span>24 hours</span> of your project being accepted; revisions and the final video follow. For larger or more complex projects we agree the timeline with you first. <a href="/terms/#turnaround" style="color:var(--accent)">How it works</a></div>
-                    <div class="price-note"><b>What is included</b>Two rounds of revisions on every edit, and final files sized for your platform.</div>
-                </div>
-                <div class="center-cta"><a href="/start/" class="btn btn-primary btn-hero">Send your footage →</a></div>
-            </div>
-        </section>
+<section class="block" id="pricing">
+  <div class="wrap">
+    <div class="head"><h2 class="scan"><span class="ln" data-text="Clear prices.">Clear prices.</span> <span class="ln hot" data-text="A fixed quote first.">A fixed quote first.</span></h2>
+      <p>Launch pricing in US dollars. Your exact quote is confirmed after we see the footage and the brief.</p></div>
+    <div class="prices">
+      <div class="price lead"><div class="amt">$8<small>per video</small></div><div><h3>Short-form edit</h3><p>One video up to 60 seconds, from your footage, with captions, dynamic text, animations, transitions, music, sound effects and color grading. First version within 24 hours of project acceptance on eligible projects. Longer videos are $8 per minute.</p></div><a href="/start/" class="btn btn-main">Send your footage</a></div>
+      <div class="price"><div class="amt">$15<small>per video</small></div><div><h3>Editing + AI visuals</h3><p>Your footage plus AI-generated clips or images added to the edit. Up to 60 seconds.</p></div></div>
+      <div class="price"><div class="amt">$25<small>per video</small></div><div><h3>Full AI video</h3><p>No shoot required. Give us the idea and we produce the whole video with AI tools. Up to 60 seconds. <a class="link" href="#work">See a sample</a></p></div></div>
+      <div class="price"><div class="amt">$40<small>per episode</small></div><div><h3>Podcast episode</h3><p>One full episode up to 60 minutes. Short clips cut from the episode, with captions and music, are $8 each.</p></div></div>
+    </div>
+    <div class="notes"><p><b>Two rounds of revisions</b> on every edit, and final files sized for your platform.</p><p><b>24-hour turnaround</b> means the first version, on eligible projects, counted from acceptance. For larger or more complex projects we agree the timeline with you first. <a class="link" href="/terms/#turnaround">How it works</a></p></div>
+  </div>
+</section>
 
-        <section class="block" id="faq">
-            <div class="wrap">
-                <div class="section-head">
-                    <p class="meta">[ Questions ]</p>
-                    <h2>Before you send.</h2>
-                </div>
-                <div class="faq">
+<section class="block" id="faq">
+  <div class="wrap faq-wrap">
+    <h2 class="scan"><span class="ln" data-text="Before you send">Before you send</span></h2>
+    <div class="faq">
                     <details>
                         <summary>How do I send large files?</summary>
                         <p>The upload page takes files up to 1 GB each and 10 GB per project, straight from your browser. If your footage is already on Google Drive, Dropbox or Frame.io, paste the link instead.</p>
@@ -443,11 +253,11 @@
                     </details>
                     <details>
                         <summary>Can I see reviews from past clients?</summary>
-                        <p>Yes. Our client reviews and past projects are public on <a href="https://www.upwork.com/freelancers/~015fe2fc26d880e899?mp_source=share" target="_blank" rel="noopener noreferrer" style="color:var(--accent)">our Upwork profile</a>.</p>
+                        <p>Yes. Our client reviews and past projects are public on <a href="https://www.upwork.com/freelancers/~015fe2fc26d880e899?mp_source=share" target="_blank" rel="noopener noreferrer" class="link">our Upwork profile</a>.</p>
                     </details>
                     <details>
                         <summary>How fast is delivery?</summary>
-                        <p>For eligible short-form edits you get the first version within 24 hours, counted from the moment your project is accepted: we have reviewed your footage, you have approved the quote, and we have everything we need. That is the first delivery, not the final video: you then review it and revisions follow, so the final video can take more than one day. Podcasts, AI videos, several videos at once and complex edits take longer, so we discuss and agree the timeline with you before we start. Full details are in our <a href="/terms/#turnaround" style="color:var(--accent)">Terms</a>.</p>
+                        <p>For eligible short-form edits you get the first version within 24 hours, counted from the moment your project is accepted: we have reviewed your footage, you have approved the quote, and we have everything we need. That is the first delivery, not the final video: you then review it and revisions follow, so the final video can take more than one day. Podcasts, AI videos, several videos at once and complex edits take longer, so we discuss and agree the timeline with you before we start. Full details are in our <a href="/terms/#turnaround" class="link">Terms</a>.</p>
                     </details>
                     <details>
                         <summary>When do I pay?</summary>
@@ -455,7 +265,7 @@
                     </details>
                     <details>
                         <summary>Can I get a refund?</summary>
-                        <p>Yes. Cancel before we start and you get a full refund. If the edit does not match what was agreed after the included revisions, or we miss the delivery time in your quote, you get your money back for that video. See the <a href="/refunds/" style="color:var(--accent)">Refund Policy</a>.</p>
+                        <p>Yes. Cancel before we start and you get a full refund. If the edit does not match what was agreed after the included revisions, or we miss the delivery time in your quote, you get your money back for that video. See the <a href="/refunds/" class="link">Refund Policy</a>.</p>
                     </details>
                     <details>
                         <summary>Is my footage kept private?</summary>
@@ -466,31 +276,29 @@
                         <p>Our editors are in Sri Lanka (GMT+5:30) and work with clients worldwide in English. Send footage at the end of your day and it is in our queue by our morning.</p>
                     </details>
                 </div>
-            </div>
-        </section>
+  </div>
+</section>
 
-        <section class="final" id="contact">
-            <h2>Have footage?<br><span class="accent">Send it now.</span></h2>
-            <p>Upload what you shot, exactly as it is. We will take it from there and come back with a fixed quote.</p>
-            <a href="/start/" class="btn btn-primary btn-hero">Send your footage →</a>
-            <span class="alt">Prefer to ask first? Email <a class="email-link" href="mailto:banuka@bkauthoritymedia.com?subject=Video%20editing%20project" data-email="banuka@bkauthoritymedia.com">banuka@bkauthoritymedia.com</a><span class="copied" id="emailCopied" hidden> (address copied)</span> or <a href="https://wa.me/94767794670?text=Hi%20BK%20Video%20Edit%2C%20I%27d%20like%20to%20ask%20about%20a%20video%20project." target="_blank" rel="noopener noreferrer">message us on WhatsApp</a>.</span>
-        </section>
-    </main>
+<section class="final" id="contact">
+  <div class="wrap">
+    <h2 class="scan"><span class="ln" data-text="Have footage?">Have footage?</span> <span class="ln hot" data-text="Send it now.">Send it now.</span></h2>
+    <p>Upload what you shot, exactly as it is. We will take it from there and come back with a fixed quote.</p>
+    <a href="/start/" class="btn btn-main btn-lg">Send your footage</a>
+    <p class="alt">Prefer to ask first? Email <a class="email-link link" href="mailto:banuka@bkauthoritymedia.com?subject=Video%20editing%20project" data-email="banuka@bkauthoritymedia.com">banuka@bkauthoritymedia.com</a><span id="emailCopied" hidden> (address copied)</span> or <a class="link" href="https://wa.me/94767794670?text=Hi%20BK%20Video%20Edit%2C%20I%27d%20like%20to%20ask%20about%20a%20video%20project." target="_blank" rel="noopener noreferrer">message us on WhatsApp</a>.</p>
+  </div>
+</section>
+</main>
 
-    <footer class="site">
-        <div class="footer-inner">
-            <span>&copy; 2026 Banuka Kannangara (Pvt) Ltd · Trading as BK Video Edit</span>
-            <div class="footer-links">
-                <a href="/start/">Send footage</a>
-                <a href="https://www.upwork.com/freelancers/~015fe2fc26d880e899?mp_source=share" target="_blank" rel="noopener noreferrer">Upwork</a>
-                <a href="/terms/">Terms</a>
-                <a href="/refunds/">Refunds</a>
-                <a href="/privacy/">Privacy</a>
-                <a href="#home">Back to top ↑</a>
-            </div>
-        </div>
-    </footer>
-    <script>
+<footer class="site">
+  <div class="big" aria-hidden="true">BK Video Edit</div>
+  <div class="foot">
+    <nav aria-label="Footer"><a href="#work">Work</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="/start/">Send footage</a><a href="https://www.upwork.com/freelancers/~015fe2fc26d880e899?mp_source=share" target="_blank" rel="noopener noreferrer">Upwork</a><a href="/terms/">Terms</a><a href="/refunds/">Refunds</a><a href="/privacy/">Privacy</a></nav>
+    <button class="sound" type="button" aria-pressed="false" data-sound><span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="sound-t">Sound off</span></button>
+    <a href="#home" class="link" data-top>Back to top</a>
+    <span>&copy; 2026 Banuka Kannangara (Pvt) Ltd, trading as BK Video Edit</span>
+  </div>
+</footer>
+<script>
         // Email links: many visitors have no mail app set up, so a click also copies the address.
         document.querySelectorAll('.email-link').forEach(function (link) {
             link.addEventListener('click', function () {
@@ -538,5 +346,9 @@
             });
         })();
     </script>
+
+<script src="/assets/js/site.js" defer></script>
+<script src="/assets/js/story.js" defer></script>
+<script type="module" src="/assets/js/hero.js"></script>
 </body>
 </html>
