@@ -80,3 +80,6 @@ footer.site { padding: 2.5rem 0 3rem; background: var(--leaf); color: #C9DBD0; b
 @media (max-width: 560px) { #talkForm, .steps { grid-template-columns: 1fr; } .head-act .btn { display: none; } .audit .btn, .acts .btn { width: 100%; }
   .bar { display: flex; position: fixed; left: .8rem; right: .8rem; bottom: .8rem; z-index: 40; box-shadow: 0 8px 24px rgba(10,27,34,.35); transform: translateY(140%); transition: transform .3s var(--ease); } .show-bar .bar { transform: none; } footer.site { padding-bottom: 6rem; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition-duration: .01ms !important; animation: none !important; } }
+/* 2026-12-24: two price cards and the monthly line under them */
+@media (min-width: 1081px) { .packs.two { grid-template-columns: 1fr 1fr; } }
+.packs.two .for { min-height: 0; } .audit.monthly { margin-top: 2rem; } .packs.two .amt span { white-space: normal; }

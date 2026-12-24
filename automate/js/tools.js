@@ -218,7 +218,7 @@
         <ul>${it.jobs.map(j => `<li><b>${two(j.when)}</b><p>${two(j.do)}</p></li>`).join('')}</ul>
         <div class="i-human"><h4>${two(['මේක මිනිස්සුමයි කරන්නේ', 'This stays with people'])}</h4><p>${two(it.human)}</p></div>
         <footer><a class="t-btn" data-wa="industry" href="https://wa.me/${WA}?text=BK%20Automate%3A%20" target="_blank" rel="noopener">${two(['මගේ තැන ගැන WhatsApp කරන්න', 'WhatsApp us about my place'])}</a>
-          <p>${two(['මේවා උදාහරණ. ඔයාගෙ තැනට හරියන ඒවා audit එකේදි තෝරනවා.', 'These are examples. The audit finds the ones that fit your place.'])}</p></footer>`;
+          <p>${two(['මේවා උදාහරණ. ඔයාගෙ තැනට හරියන ඒවා free call එකේදි තෝරනවා.', 'These are examples. On the free call we find the ones that fit your place.'])}</p></footer>`;
     };
 
     const select = (it, o = {}) => {
